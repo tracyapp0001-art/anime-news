@@ -29,6 +29,7 @@ from photos import add_photos, from_feed
 ROOT = Path(__file__).resolve().parent
 STORE = ROOT / "data" / "news.json"
 OUT = ROOT / "public"
+OLD_HOME = ROOT / "github-pages"
 HOUR = 3600
 MAX_FEED_BYTES = 5_000_000
 
@@ -339,6 +340,24 @@ def render(config, store):
     print(f"Built public/index.html: {len(store['stories'])} articles, {len(groups)} stories")
 
 
+def write_old_home(config):
+    """What the github.io address shows: the site itself, or a pointer to its new home."""
+    shutil.rmtree(OLD_HOME, ignore_errors=True)
+    home = (config.get("site_url") or "").strip()
+    host = urlsplit(home).hostname or ""
+    if not is_web_link(home) or host.endswith("github.io"):
+        shutil.copytree(OUT, OLD_HOME)
+        return
+    OLD_HOME.mkdir()
+    url, name = esc(home), esc(config["site_name"])
+    (OLD_HOME / "index.html").write_text(
+        f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{name} has moved</title>'
+        f'<meta name="viewport" content="width=device-width, initial-scale=1">'
+        f'<link rel="canonical" href="{url}"><meta http-equiv="refresh" content="0; url={url}"></head>'
+        f'<body><p>{name} has moved to <a href="{url}">{url}</a>.</p></body></html>', encoding="utf-8")
+    print(f"The github.io address now forwards to {home}")
+
+
 def main():
     config = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
     saved = json.loads(STORE.read_text(encoding="utf-8")) if STORE.exists() else {"stories": []}
@@ -353,6 +372,7 @@ def main():
         STORE.parent.mkdir(exist_ok=True)
         STORE.write_text(json.dumps(saved, ensure_ascii=False, indent=1), encoding="utf-8")
     render(config, saved)
+    write_old_home(config)
     if not any_ok:
         sys.exit("Every feed failed, so nothing new was added.")
 
