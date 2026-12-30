@@ -1,28 +1,49 @@
 {
- "updated": 1798649471,
+ "updated": 1798652844,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798649471
+   "last_ok": 1798652844
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798649471
+   "last_ok": 1798652844
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798649471
+   "last_ok": 1798652844
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798649471
+   "last_ok": 1798652844
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798649471
+   "last_ok": 1798652844
   }
  },
  "stories": [
+  {
+   "source": "Anime News Network",
+   "title": "Duel Masters GT Manga Launches 4th Part 'Girls of Traversal'",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-30/duel-masters-gt-manga-launches-4th-part-girls-of-traversal/.245349",
+   "published": 1798650000,
+   "excerpt": "",
+   "topics": [
+    "manga"
+   ],
+   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g70/cms/news.10/245349/duel-masters-gt-part-4.jpg",
+   "image_checked": 1798652847,
+   "cover": {
+    "title": "Duel Masters GT: Gear of the Twin heart",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx218034-wkXdZIjJXJPx.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx218034-wkXdZIjJXJPx.jpg",
+    "color": "#f10da1",
+    "link": "https://anilist.co/manga/218034"
+   },
+   "cover_checked": 1798652847,
+   "cover_rules": 2
+  },
   {
    "source": "Crunchyroll News",
    "title": "Year in Review: Our Favorite Video Games, Moments & More From 2026",
@@ -47,10 +68,10 @@
     "games"
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH5/cms/news.6/198492/gundam-battle-operation-2.jpg",
-   "image_checked": 1798649474,
    "cover": null,
    "cover_checked": 1798649476,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798649474
   },
   {
    "source": "Anime News Network",
@@ -62,10 +83,10 @@
     "manga"
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gDO/cms/news.6/196121/k-manga_icon.jpg",
-   "image_checked": 1798649474,
    "cover": null,
    "cover_checked": 1798649476,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798649474
   },
   {
    "source": "Anime Corner",
