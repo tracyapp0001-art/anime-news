@@ -1,25 +1,25 @@
 {
- "updated": 1798626476,
+ "updated": 1798627834,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798626476
+   "last_ok": 1798627834
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798626476
+   "last_ok": 1798627834
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798626476
+   "last_ok": 1798627834
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798626476
+   "last_ok": 1798627834
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798626476
+   "last_ok": 1798627834
   }
  },
  "stories": [
@@ -33,10 +33,10 @@
     "manga"
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIG/cms/news.10/245280/ansatsuyuusha.jpg",
-   "image_checked": 1798626478,
    "cover": null,
    "cover_checked": 1798626484,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798626478
   },
   {
    "source": "Anime News Network",
@@ -48,10 +48,10 @@
     "manga"
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD9/cms/news.10/245292/jiraiglico-mangavol01.jpg",
-   "image_checked": 1798626478,
    "cover": null,
    "cover_checked": 1798626484,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798626478
   },
   {
    "source": "Anime News Network",
@@ -63,10 +63,10 @@
     "manga"
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFF/cms/news.10/245341/doushishoujoyo.jpg",
-   "image_checked": 1798626478,
    "cover": null,
    "cover_checked": 1798626484,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798626478
   },
   {
    "source": "Anime News Network",
@@ -78,7 +78,6 @@
     "manga"
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ3/cms/news.8/221143/the-fed-up-office-lady.jpg",
-   "image_checked": 1798626478,
    "cover": {
     "title": "The Fed-Up Office Lady Wants to Serve the Villainess",
     "small": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx154008-8ePItZG91GWX.jpg",
@@ -87,7 +86,8 @@
     "link": "https://anilist.co/manga/154008"
    },
    "cover_checked": 1798626484,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798626478
   },
   {
    "source": "Anime News Network",
