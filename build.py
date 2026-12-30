@@ -142,7 +142,7 @@ def collect(config, saved, now):
             if old:  # keep the first date seen, so edits don't bounce old news to the top
                 story["published"] = min(old["published"], story["published"])
                 if old["title"] == story["title"]:
-                    story.update({k: old[k] for k in ("cover", "cover_checked") if k in old})
+                    story.update({k: old[k] for k in ("cover", "cover_checked", "cover_rules") if k in old})
                 if not story["image"]:
                     story.update({k: old[k] for k in ("image", "image_checked") if k in old})
             by_link[story["link"]] = story
@@ -217,7 +217,14 @@ def pick_top(groups, count=5):
         return []
     recent = [g for g in groups if g["published"] > groups[0]["published"] - 48 * HOUR]
     top = sorted(recent, key=lambda g: (
-        -len(g["stories"]), not any(s.get("image") or s.get("cover") for s in g["stories"]), -g["published"]))[:count]
+        -len(g["stories"]), not any(s.get("image") or s.get("cover") for s in g["stories"]), -g["published"]))
+    seen, varied = set(), []
+    for g in top:  # one panel per series, so a single announcement can't fill two
+        series = {s["cover"]["title"] for s in g["stories"] if s.get("cover")}
+        if not series & seen:
+            varied.append(g)
+            seen |= series
+    top = varied[:count]
     return top if len(top) == count else []
 
 

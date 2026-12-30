@@ -38,7 +38,11 @@ LEAD_IN = re.compile(r"^(?:.*\b(?:version|adaptation|cover|trailer|cast|creator|
                      r"japan box office:|review:|interview:|new|the)\s+", re.I)
 SUFFIX = re.compile(r"\s+(?:(?:the )?(?:final|first|second|third|\d+(?:st|nd|rd|th)) season|season \d+|"
                     r"part \d+|cour \d+|series|tv|movie|\d|ii|iii|iv)$")
-NOT_SERIES = {"anime", "manga", "crunchyroll", "hidive", "netflix", "japan", "japanese", "kodansha", "shueisha",
+WEAK_STOPS = {"to", "is", "are", "on", "in", "at", "with", "for", "from", "by", "creator", "author"}
+OF_SERIES = re.compile(r"\b(?:version|adaptation) of ", re.I)
+RULES = 2  # raise this after changing the matching, so saved covers are checked again
+NOT_SERIES = {"horror", "romance", "fantasy", "comedy", "action", "bl", "sports", "official",
+              "anime", "manga", "crunchyroll", "hidive", "netflix", "japan", "japanese", "kodansha", "shueisha",
               "news", "review", "interview", "feature", "video", "studio", "voice actor", "funimation", "viz media",
               "anime herald", "anime corner", "myanimelist", "the anime", "the manga"}
 
@@ -53,13 +57,21 @@ def plain(text):
 def names_in(headline):
     """Possible series names in a headline, best guess first, as (name, was_quoted)."""
     found = [(m.group(1), True) for m in QUOTED.finditer(headline)]
-    rest = QUOTED.sub(" ", headline)
-    pieces = [headline] + re.split(r"[:,]\s+|\s+//\s+", headline) if not found else [rest]
-    for piece in pieces:
+    quotes = bool(found)
+    first_only = [QUOTED.sub(" ", headline)] if quotes else [headline]
+    later = [] if quotes else re.split(r"[:,]\s+|\s+//\s+", headline)
+    for i, piece in enumerate(first_only + later):
         for text in (LEAD_IN.sub("", piece), piece):
             stop = STOP.search(" " + text)
-            name = (" " + text)[:stop.start()] if stop else text
-            found.append((name.strip(" ,:-–—"), False))
+            name = ((" " + text)[:stop.start()] if stop else text).strip(" ,:-–—")
+            # One word is too little to go on unless the headline clearly names it:
+            # "Kagurabachi Manga Tops" is fine, "Kimi to Hanabi" or "Horror Creator" is not.
+            if len(plain(name).split()) < 2:
+                clear = stop and stop.group(0).split()[-1].lower() not in WEAK_STOPS
+                named = piece.startswith(name) or OF_SERIES.search(piece)
+                if quotes or i or not clear or not named:
+                    continue
+            found.append((name, False))
     unique, seen = [], set()
     for name, quoted in found:
         key = plain(name)
@@ -85,7 +97,7 @@ def fits(title, name, quoted, headline):
         return 3
     if len(t.split()) >= 4 and set(t.split()) <= set(h.split()):
         return 2.5
-    if quoted and len(n) >= 6 and f" {n} " in f" {t} ":
+    if quoted and len(n) >= 6 and " " not in n and f" {t} ".endswith(f" {n} "):
         return 2
     return 0
 
@@ -131,6 +143,8 @@ def add_covers(stories, now, url=API, pause=PAUSE):
     """Fills in story["cover"] for stories that have not been looked up yet."""
     cache, requests, matched, looked = {}, 0, 0, 0
     for story in stories:
+        if story.get("cover_rules") != RULES:
+            story["cover"], story["cover_checked"], story["cover_rules"] = None, 0, RULES
         if story.get("cover") or now - story.get("cover_checked", 0) < RETRY_AFTER:
             continue
         best, best_score = None, 0
