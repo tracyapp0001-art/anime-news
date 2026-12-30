@@ -1,28 +1,49 @@
 {
- "updated": 1798631126,
+ "updated": 1798635481,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798631126
+   "last_ok": 1798635481
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798631126
+   "last_ok": 1798635481
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798631126
+   "last_ok": 1798635481
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798631126
+   "last_ok": 1798635481
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798631126
+   "last_ok": 1798635481
   }
  },
  "stories": [
+  {
+   "source": "Anime Corner",
+   "title": "Interview: The Apothecary Diaries Author Hyuganatsu on Maomao's Popularity - \"She Says Everything She Thinks, Straight Up\"",
+   "link": "https://animecorner.me/interview-hyuganatsu-the-apothecary-diaries-manga-barcelona-2026/",
+   "published": 1798635159,
+   "excerpt": "The Apothecary Diaries author Hyuganatsu spoke with us at Manga Barcelona about Maomao's popularity and bringing the web novel to print.",
+   "topics": [
+    "manga"
+   ],
+   "image": "https://static.animecorner.me/2026/12/1798634296-a5f232d7f6f727616caedddcb5baf1aa.png",
+   "image_checked": 1798635484,
+   "cover": {
+    "title": "The Apothecary Diaries",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx99022-Hh2WdyNgR8HM.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx99022-Hh2WdyNgR8HM.jpg",
+    "color": "",
+    "link": "https://anilist.co/manga/99022"
+   },
+   "cover_checked": 1798635485,
+   "cover_rules": 2
+  },
   {
    "source": "Anime News Network",
    "title": "Shunji Etō's New Manga Launches on WEBTOON in 9 Languages",
