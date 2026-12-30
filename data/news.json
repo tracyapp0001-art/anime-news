@@ -1,25 +1,25 @@
 {
- "updated": 1798621164,
+ "updated": 1798624381,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798621164
+   "last_ok": 1798624381
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798621164
+   "last_ok": 1798624381
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798621164
+   "last_ok": 1798624381
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798621164
+   "last_ok": 1798624381
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798621164
+   "last_ok": 1798624381
   }
  },
  "stories": [
@@ -35,8 +35,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA5/cms/news.10/245232/9781647296582.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -50,8 +50,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF4/cms/news.7/207477/322307001167.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime Corner",
@@ -71,8 +71,8 @@
     "link": "https://anilist.co/anime/189121"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -86,8 +86,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKK/cms/news.10/245234/ghdn2cdagaaatxl.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime Herald",
@@ -122,8 +122,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI3/cms/news.10/245270/81v9ejr-lnl.sl1500.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -143,8 +143,8 @@
     "link": "https://anilist.co/manga/183955"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -164,8 +164,8 @@
     "link": "https://anilist.co/manga/193554"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime Corner",
@@ -179,8 +179,8 @@
    "image": "https://static.animecorner.me/2026/12/1798588479-ec4c3b9f13e459c5755c389b8ead1763-1024x576.png",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -194,8 +194,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK5/cms/news.10/245274/fall-in-love-like-a-comic.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -209,8 +209,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE5/cms/news.10/245283/preventer-7.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -230,8 +230,8 @@
     "link": "https://anilist.co/manga/159459"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime Corner",
@@ -251,8 +251,8 @@
     "link": "https://anilist.co/manga/85281"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Crunchyroll News",
@@ -278,8 +278,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA8/cms/news.10/245294/yuasan.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime Corner",
@@ -293,8 +293,8 @@
    "image": "https://static.animecorner.me/2026/12/1798564723-d40a6c9bf82ab5812a557bc91cf32a88-1024x576.png",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -308,8 +308,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/news.10/245313/hahntfbbuaaucs7.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime Corner",
@@ -329,8 +329,8 @@
     "link": "https://anilist.co/anime/5081"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -344,8 +344,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gED/cms/news.10/245314/hamswlibmaa7tof.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "MyAnimeList",
@@ -393,8 +393,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gT3/cms/news.10/245320/gintamagame.png.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime Corner",
@@ -408,8 +408,8 @@
    "image": "https://static.animecorner.me/2026/12/1798563284-beb53704d2b893ae930c47ef92fbf1b7-1024x536.png",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime Corner",
@@ -430,8 +430,8 @@
     "link": "https://anilist.co/anime/206949"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -446,8 +446,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gNM/youtube/gJJAgj2K2r8.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime Corner",
@@ -459,8 +459,8 @@
    "image": "https://static.animecorner.me/2026/12/1798557943-d17fa7fe873af649b4aab50662bdb9b2-1024x576.png",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime Corner",
@@ -475,8 +475,8 @@
    "image": "https://static.animecorner.me/2026/12/1798556860-e428f57d6de4df17c9a40e86c16e407d-1024x576.png",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime Corner",
@@ -490,8 +490,8 @@
    "image": "https://static.animecorner.me/2026/12/1798553175-f68a2dc3765831dd4b3e61d1861c6762.png",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Crunchyroll News",
@@ -532,8 +532,8 @@
     "link": "https://anilist.co/anime/186822"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime Corner",
@@ -553,8 +553,8 @@
     "link": "https://anilist.co/anime/105749"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -574,8 +574,8 @@
     "link": "https://anilist.co/manga/104640"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -597,8 +597,8 @@
     "link": "https://anilist.co/anime/206949"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -612,8 +612,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gNP/cms/news.10/245327/topman02.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "MyAnimeList",
@@ -655,8 +655,8 @@
     "link": "https://anilist.co/manga/209840"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime Corner",
@@ -676,8 +676,8 @@
     "link": "https://anilist.co/manga/103890"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime Corner",
@@ -692,8 +692,8 @@
    "image": "https://static.animecorner.me/2026/12/1798522971-d0a10d92a45e1b2b0648996dc4f71074-1024x576.png",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -713,8 +713,8 @@
     "link": "https://anilist.co/manga/98544"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime Corner",
@@ -735,8 +735,8 @@
     "link": "https://anilist.co/anime/161645"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime Corner",
@@ -750,8 +750,8 @@
    "image": "https://static.animecorner.me/2026/12/1798520192-cc28edc18f61e3a3323e59928bbb34b4-1024x576.png",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime Corner",
@@ -772,8 +772,8 @@
     "link": "https://anilist.co/anime/113415"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -793,8 +793,8 @@
     "link": "https://anilist.co/manga/206887"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime Corner",
@@ -814,8 +814,8 @@
     "link": "https://anilist.co/anime/189121"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -835,8 +835,8 @@
     "link": "https://anilist.co/manga/101942"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -850,8 +850,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIH/cms/news.8/227747/kimetsu.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -865,8 +865,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHI/cms/news.10/245316/977a869dc452b28944480c39dd1ed380.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -880,8 +880,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gUC/cms/news.10/245184/71yu5yr003l.sl1000.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Crunchyroll News",
@@ -930,8 +930,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/news.10/245261/mecha1lq.webp",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -945,8 +945,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gMQ/cms/news.10/245290/lance.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -960,8 +960,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gII/herald/204280/nintendo.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -975,8 +975,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLD/cms/news.10/245223/set-my-heart-on-fire.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -997,8 +997,8 @@
     "link": "https://anilist.co/anime/161645"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -1018,8 +1018,8 @@
     "link": "https://anilist.co/manga/118586"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -1033,8 +1033,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHD/cms/news.9/242234/mera-death.png.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -1049,8 +1049,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/news.10/243996/this-world-is-worth-fighting-for.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Crunchyroll News",
@@ -1084,8 +1084,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gED/cms/news.10/243744/tsugumiproject-kv2.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -1099,8 +1099,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g74/cms/news.10/245295/flip.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -1120,8 +1120,8 @@
     "link": "https://anilist.co/anime/21087"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime Corner",
@@ -1136,8 +1136,8 @@
    "image": "https://static.animecorner.me/2026/12/1798481383-432958fee079d73fa64a72d671d19d5d-1024x576.png",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime Corner",
@@ -1152,8 +1152,8 @@
    "image": "https://static.animecorner.me/2026/12/1798477946-9e2415be1b54e9303ffda450793656bc.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -1167,8 +1167,8 @@
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHH/cms/news.10/242682/zombie-kv.jpg",
    "cover": null,
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "MyAnimeList",
@@ -1208,8 +1208,8 @@
     "link": "https://anilist.co/anime/204738"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -1229,8 +1229,8 @@
     "link": "https://anilist.co/anime/204011"
    },
    "cover_checked": 1798621177,
-   "image_checked": 1798620256,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime Corner",
@@ -1244,10 +1244,10 @@
     "music"
    ],
    "image": "https://static.animecorner.me/2026/12/1798475268-49107c3f382a3fbb4f8c5db3c579ab65-1024x576.png",
-   "image_checked": 1798620256,
    "cover": null,
    "cover_checked": 1798621177,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime Corner",
@@ -1259,7 +1259,6 @@
     "anime"
    ],
    "image": "https://static.animecorner.me/2026/12/1798474447-133ebc0a7747155f35547a7325ec07a7-1024x576.png",
-   "image_checked": 1798620256,
    "cover": {
     "title": "PSYREN",
     "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg",
@@ -1268,7 +1267,8 @@
     "link": "https://anilist.co/anime/204011"
    },
    "cover_checked": 1798621177,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798620256
   },
   {
    "source": "Anime News Network",
@@ -1280,7 +1280,6 @@
     "anime"
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJK/youtube/_S5xozPB4t8.jpg",
-   "image_checked": 1798621166,
    "cover": {
     "title": "Gridman Universe",
     "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx142684-Ce7iZaaqO35y.png",
@@ -1289,7 +1288,8 @@
     "link": "https://anilist.co/anime/142684"
    },
    "cover_checked": 1798621177,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798621166
   },
   {
    "source": "MyAnimeList",
@@ -1337,10 +1337,10 @@
     "anime"
    ],
    "image": "https://static.animecorner.me/2026/12/1798470680-e132e745659a25bd6e39ec54d5789d0b.png",
-   "image_checked": 1798621166,
    "cover": null,
    "cover_checked": 1798621177,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798621166
   },
   {
    "source": "MyAnimeList",
@@ -1373,10 +1373,10 @@
     "anime"
    ],
    "image": "https://static.animecorner.me/2026/12/1797094860-8123bb4f9e25a99a75dd03bbc7e6aab9.jpg",
-   "image_checked": 1798621166,
    "cover": null,
    "cover_checked": 1798621177,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798621166
   },
   {
    "source": "Crunchyroll News",
@@ -1443,10 +1443,10 @@
     "anime"
    ],
    "image": "https://static.animecorner.me/2026/12/1798452139-4b3ac62e168444c007d34af131aa68d5.png",
-   "image_checked": 1798621166,
    "cover": null,
-   "cover_checked": 0,
-   "cover_rules": 2
+   "cover_checked": 1798624383,
+   "cover_rules": 2,
+   "image_checked": 1798621166
   },
   {
    "source": "Crunchyroll News",
@@ -1458,7 +1458,16 @@
     "manga",
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/960x540/2ac0b3df45/ace-of-the-diamond.jpg"
+   "image": "https://a.storyblok.com/f/178900/960x540/2ac0b3df45/ace-of-the-diamond.jpg",
+   "cover": {
+    "title": "Ace of the Diamond",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx18689-LRIiRcgTJS1f.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx18689-LRIiRcgTJS1f.jpg",
+    "color": "#5da1f1",
+    "link": "https://anilist.co/anime/18689"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Anime News Network",
@@ -1470,7 +1479,16 @@
     "manga"
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g30/cms/news.3/157904/under-ninja.jpg",
-   "image_checked": 1798621166
+   "image_checked": 1798621166,
+   "cover": {
+    "title": "Under Ninja",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx103890-jUpMZluhZceu.png",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx103890-jUpMZluhZceu.png",
+    "color": "#35bb93",
+    "link": "https://anilist.co/manga/103890"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1481,7 +1499,16 @@
    "topics": [
     "music"
    ],
-   "image": "https://a.storyblok.com/f/178900/960x540/5cb63d6b7c/unitium-header.jpg"
+   "image": "https://a.storyblok.com/f/178900/960x540/5cb63d6b7c/unitium-header.jpg",
+   "cover": {
+    "title": "Iolite",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212517-C1RK1ylrhFQT.png",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212517-C1RK1ylrhFQT.png",
+    "color": "#1a86e4",
+    "link": "https://anilist.co/anime/212517"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Anime Herald",
@@ -1490,7 +1517,16 @@
    "published": 1798416620,
    "excerpt": "\"It’s more wholesome than you might expect. When you see the poster you expect grittiness. You expect darkness, blood, and violence. And then, smash cut, a…",
    "topics": [],
-   "image": "https://www-animeherald-com.exactdn.com/wp-content/uploads/2026/12/Firefly-Wedding-001-20261227-1024x576.jpg?strip=all"
+   "image": "https://www-animeherald-com.exactdn.com/wp-content/uploads/2026/12/Firefly-Wedding-001-20261227-1024x576.jpg?strip=all",
+   "cover": {
+    "title": "Firefly Wedding",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
+    "color": "#aebb35",
+    "link": "https://anilist.co/anime/205909"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1501,7 +1537,10 @@
    "topics": [
     "manga"
    ],
-   "image": "https://a.storyblok.com/f/178900/960x540/9550d8bfef/hideshi-hino.jpg"
+   "image": "https://a.storyblok.com/f/178900/960x540/9550d8bfef/hideshi-hino.jpg",
+   "cover": null,
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "MyAnimeList",
@@ -1512,7 +1551,16 @@
    "topics": [
     "manga"
    ],
-   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798388376-800a389ecf22d23f346a2165ed218af1.jpeg"
+   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798388376-800a389ecf22d23f346a2165ed218af1.jpeg",
+   "cover": {
+    "title": "Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx145180-6iLOf3OZRmu2.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx145180-6iLOf3OZRmu2.jpg",
+    "color": "#43aee4",
+    "link": "https://anilist.co/manga/145180"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1523,7 +1571,16 @@
    "topics": [
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/1920x1080/d808dbe73e/spirit-circle-hero.png"
+   "image": "https://a.storyblok.com/f/178900/1920x1080/d808dbe73e/spirit-circle-hero.png",
+   "cover": {
+    "title": "Spirit Circle",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219548-VaPHiy1b7U2X.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
+    "color": "",
+    "link": "https://anilist.co/anime/219548"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1534,7 +1591,16 @@
    "topics": [
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/1920x1080/00c408d4de/charisma-anime-main-trailer.png"
+   "image": "https://a.storyblok.com/f/178900/1920x1080/00c408d4de/charisma-anime-main-trailer.png",
+   "cover": {
+    "title": "Charisma",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203116-d21HYBfgobvp.png",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203116-d21HYBfgobvp.png",
+    "color": "#5d86e4",
+    "link": "https://anilist.co/anime/203116"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "MyAnimeList",
@@ -1545,7 +1611,16 @@
    "topics": [
     "manga"
    ],
-   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798379627-4b8df78a79171ea3e0ed91f321cf22ac.jpeg"
+   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798379627-4b8df78a79171ea3e0ed91f321cf22ac.jpeg",
+   "cover": {
+    "title": "The Devil is a Part-Timer!",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx66719-AYvqrGoLhpK8.png",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx66719-AYvqrGoLhpK8.png",
+    "color": "#28aef1",
+    "link": "https://anilist.co/manga/66719"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "MyAnimeList",
@@ -1557,7 +1632,16 @@
     "manga",
     "anime"
    ],
-   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798374023-095a9971864bdd389ad50ad48d1c5327.jpeg"
+   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798374023-095a9971864bdd389ad50ad48d1c5327.jpeg",
+   "cover": {
+    "title": "Spirit Circle",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219548-VaPHiy1b7U2X.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
+    "color": "",
+    "link": "https://anilist.co/anime/219548"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "MyAnimeList",
@@ -1569,7 +1653,16 @@
     "manga",
     "anime"
    ],
-   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798363450-d02370340b8f1efa53ad226a4faf3743.jpeg"
+   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798363450-d02370340b8f1efa53ad226a4faf3743.jpeg",
+   "cover": {
+    "title": "Odoru Sennen Kazoku",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214483-NV4TuIJBSFjv.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214483-NV4TuIJBSFjv.jpg",
+    "color": "#e4e435",
+    "link": "https://anilist.co/anime/214483"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1580,7 +1673,16 @@
    "topics": [
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/960x540/64145ae9a9/millennium-family.jpg"
+   "image": "https://a.storyblok.com/f/178900/960x540/64145ae9a9/millennium-family.jpg",
+   "cover": {
+    "title": "Odoru Sennen Kazoku",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214483-NV4TuIJBSFjv.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214483-NV4TuIJBSFjv.jpg",
+    "color": "#e4e435",
+    "link": "https://anilist.co/anime/214483"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "MyAnimeList",
@@ -1592,7 +1694,16 @@
     "anime",
     "film"
    ],
-   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798360461-e49c9304d4dd3b4feaa7f78b961aa5ae.jpeg"
+   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798360461-e49c9304d4dd3b4feaa7f78b961aa5ae.jpeg",
+   "cover": {
+    "title": "Blue Box",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx170942-KKcLfQzV57nG.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx170942-KKcLfQzV57nG.jpg",
+    "color": "#5daee4",
+    "link": "https://anilist.co/anime/170942"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1603,7 +1714,16 @@
    "topics": [
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/960x540/b914e0e54f/blue-box-season-3.jpg"
+   "image": "https://a.storyblok.com/f/178900/960x540/b914e0e54f/blue-box-season-3.jpg",
+   "cover": {
+    "title": "Blue Box",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx170942-KKcLfQzV57nG.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx170942-KKcLfQzV57nG.jpg",
+    "color": "#5daee4",
+    "link": "https://anilist.co/anime/170942"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "MyAnimeList",
@@ -1614,7 +1734,10 @@
    "topics": [
     "manga"
    ],
-   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798304562-9475ae29e763695c8e43f84fb3862267.jpeg"
+   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798304562-9475ae29e763695c8e43f84fb3862267.jpeg",
+   "cover": null,
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "MyAnimeList",
@@ -1625,7 +1748,16 @@
    "topics": [
     "anime"
    ],
-   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798299623-01c2e1c350cf95e256b541faf032c124.jpeg"
+   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798299623-01c2e1c350cf95e256b541faf032c124.jpeg",
+   "cover": {
+    "title": "Black Clover",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx97940-fyh8o7gNbha0.png",
+    "color": "#d6c96b",
+    "link": "https://anilist.co/anime/97940"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1636,7 +1768,16 @@
    "topics": [
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/1000x563/94a1846dab/black-clover-season-2.jpeg"
+   "image": "https://a.storyblok.com/f/178900/1000x563/94a1846dab/black-clover-season-2.jpeg",
+   "cover": {
+    "title": "Black Clover",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx97940-fyh8o7gNbha0.png",
+    "color": "#d6c96b",
+    "link": "https://anilist.co/anime/97940"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1647,7 +1788,16 @@
    "topics": [
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/1280x905/2a76a6cc71/you-and-i-are-polar-opposites-collab.png"
+   "image": "https://a.storyblok.com/f/178900/1280x905/2a76a6cc71/you-and-i-are-polar-opposites-collab.png",
+   "cover": {
+    "title": "Everlasting Heart",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/20480.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/20480.jpg",
+    "color": "",
+    "link": "https://anilist.co/anime/20480"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1660,7 +1810,16 @@
     "film",
     "music"
    ],
-   "image": "https://a.storyblok.com/f/178900/1920x1080/c88f80074c/chou-kaguya-meshi-anime.png"
+   "image": "https://a.storyblok.com/f/178900/1920x1080/c88f80074c/chou-kaguya-meshi-anime.png",
+   "cover": {
+    "title": "Cosmic Princess Kaguya!",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx201903-v43gxQKw8Tc8.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx201903-v43gxQKw8Tc8.jpg",
+    "color": "#e46b35",
+    "link": "https://anilist.co/anime/201903"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "MyAnimeList",
@@ -1672,7 +1831,10 @@
     "anime",
     "film"
    ],
-   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798293665-10a0fd1ea1f92a9b596cd88a1edf0b68.jpeg"
+   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798293665-10a0fd1ea1f92a9b596cd88a1edf0b68.jpeg",
+   "cover": null,
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1684,7 +1846,16 @@
     "manga",
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/960x540/5100a76fb8/a_tale_of_the_secret_saint_header2.jpg"
+   "image": "https://a.storyblok.com/f/178900/960x540/5100a76fb8/a_tale_of_the_secret_saint_header2.jpg",
+   "cover": {
+    "title": "A Tale of the Secret Saint",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187402-ReKkLwFmMV3q.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187402-ReKkLwFmMV3q.jpg",
+    "color": "#50bbe4",
+    "link": "https://anilist.co/anime/187402"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1695,7 +1866,10 @@
    "topics": [
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/1920x1080/1415f14e63/from-far-away-ending-hero.png"
+   "image": "https://a.storyblok.com/f/178900/1920x1080/1415f14e63/from-far-away-ending-hero.png",
+   "cover": null,
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "MyAnimeList",
@@ -1708,7 +1882,16 @@
     "anime",
     "film"
    ],
-   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798292548-bc0536d6e9b990b534c8d2ead33640ea.jpeg"
+   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798292548-bc0536d6e9b990b534c8d2ead33640ea.jpeg",
+   "cover": {
+    "title": "Chou Kaguya Meshi!",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221651-i4HxQUGYjXXk.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221651-i4HxQUGYjXXk.jpg",
+    "color": "#e4a150",
+    "link": "https://anilist.co/anime/221651"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1719,7 +1902,16 @@
    "topics": [
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/1920x1080/43043b9a8c/gundam-rg-hero.png"
+   "image": "https://a.storyblok.com/f/178900/1920x1080/43043b9a8c/gundam-rg-hero.png",
+   "cover": {
+    "title": "Kidou Senshi Gundam RG XARX-ZERO",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214380-s4oDV8jyL1zQ.png",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214380-s4oDV8jyL1zQ.png",
+    "color": "#aec9e4",
+    "link": "https://anilist.co/anime/214380"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "MyAnimeList",
@@ -1730,7 +1922,16 @@
    "topics": [
     "anime"
    ],
-   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798289286-9720fe9978d04ed8c1afc2dc520c076b.jpeg"
+   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798289286-9720fe9978d04ed8c1afc2dc520c076b.jpeg",
+   "cover": {
+    "title": "Kidou Senshi Gundam RG XARX-ZERO",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214380-s4oDV8jyL1zQ.png",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214380-s4oDV8jyL1zQ.png",
+    "color": "#aec9e4",
+    "link": "https://anilist.co/anime/214380"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1742,7 +1943,16 @@
     "manga",
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/1920x1080/7a1eb1310d/vermillion-mask-ep12.jpeg"
+   "image": "https://a.storyblok.com/f/178900/1920x1080/7a1eb1310d/vermillion-mask-ep12.jpeg",
+   "cover": {
+    "title": "The Vermilion Mask",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195571-fvj7u5GI7BRT.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195571-fvj7u5GI7BRT.jpg",
+    "color": "#e4bb5d",
+    "link": "https://anilist.co/anime/195571"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1754,7 +1964,16 @@
     "manga",
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/1280x720/fddcf56228/murcielago_header5.jpg"
+   "image": "https://a.storyblok.com/f/178900/1280x720/fddcf56228/murcielago_header5.jpg",
+   "cover": {
+    "title": "MURCIÉLAGO",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx85281-nQMiUnSqg0F0.png",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85281-nQMiUnSqg0F0.png",
+    "color": "#e4281a",
+    "link": "https://anilist.co/manga/85281"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1766,7 +1985,10 @@
     "anime",
     "music"
    ],
-   "image": "https://a.storyblok.com/f/178900/960x540/0fb7756df1/spira-spica-my-dress-up-darling-collab-mv.jpg"
+   "image": "https://a.storyblok.com/f/178900/960x540/0fb7756df1/spira-spica-my-dress-up-darling-collab-mv.jpg",
+   "cover": null,
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1777,7 +1999,10 @@
    "topics": [
     "music"
    ],
-   "image": "https://a.storyblok.com/f/178900/960x540/1e9824f1a4/hina-aoki-arena-a5-mv.jpg"
+   "image": "https://a.storyblok.com/f/178900/960x540/1e9824f1a4/hina-aoki-arena-a5-mv.jpg",
+   "cover": null,
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1789,7 +2014,10 @@
     "anime",
     "music"
    ],
-   "image": "https://a.storyblok.com/f/178900/960x540/822d83cbd8/mai-chihara-sayonara-princess-mv.jpg"
+   "image": "https://a.storyblok.com/f/178900/960x540/822d83cbd8/mai-chihara-sayonara-princess-mv.jpg",
+   "cover": null,
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1801,7 +2029,16 @@
     "manga",
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/960x540/45dc9b216c/ghost-meets-gal-season-2.jpg"
+   "image": "https://a.storyblok.com/f/178900/960x540/45dc9b216c/ghost-meets-gal-season-2.jpg",
+   "cover": {
+    "title": "Ghost Meets Gal!",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214703-iXoaVH6UkiZd.png",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214703-iXoaVH6UkiZd.png",
+    "color": "#5daee4",
+    "link": "https://anilist.co/anime/214703"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1814,7 +2051,10 @@
     "anime"
    ],
    "image": "",
-   "image_checked": 1798621166
+   "image_checked": 1798621166,
+   "cover": null,
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1826,7 +2066,16 @@
     "manga",
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/1920x1080/ed1d04b784/firefly_wedding_episode12_header.jpg"
+   "image": "https://a.storyblok.com/f/178900/1920x1080/ed1d04b784/firefly_wedding_episode12_header.jpg",
+   "cover": {
+    "title": "Firefly Wedding",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
+    "color": "#aebb35",
+    "link": "https://anilist.co/anime/205909"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1839,7 +2088,16 @@
     "anime",
     "music"
    ],
-   "image": "https://a.storyblok.com/f/178900/1460x821/8fd0f3f16d/the-_vermillion_mask_firestarter_collab_music_video_header.jpg"
+   "image": "https://a.storyblok.com/f/178900/1460x821/8fd0f3f16d/the-_vermillion_mask_firestarter_collab_music_video_header.jpg",
+   "cover": {
+    "title": "The Vermilion Mask",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195571-fvj7u5GI7BRT.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195571-fvj7u5GI7BRT.jpg",
+    "color": "#e4bb5d",
+    "link": "https://anilist.co/anime/195571"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "MyAnimeList",
@@ -1850,7 +2108,16 @@
    "topics": [
     "anime"
    ],
-   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798212462-f2469a90028635e33f48aaaf7a542187.jpeg"
+   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798212462-f2469a90028635e33f48aaaf7a542187.jpeg",
+   "cover": {
+    "title": "Firefly Wedding",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
+    "color": "#aebb35",
+    "link": "https://anilist.co/anime/205909"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1862,7 +2129,16 @@
     "manga",
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/960x540/7916eec534/sometimes_even_reality_is_a_lie_header2.jpg"
+   "image": "https://a.storyblok.com/f/178900/960x540/7916eec534/sometimes_even_reality_is_a_lie_header2.jpg",
+   "cover": {
+    "title": "Real mo Tama ni wa Uso wo Tsuku",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214215-HMgkEp5VxQwX.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214215-HMgkEp5VxQwX.jpg",
+    "color": "#8628fe",
+    "link": "https://anilist.co/anime/214215"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1873,7 +2149,10 @@
    "topics": [
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/1064x599/dddad9ceba/even-the-student-council-has-its-holes-holiday-art-2026.jpg"
+   "image": "https://a.storyblok.com/f/178900/1064x599/dddad9ceba/even-the-student-council-has-its-holes-holiday-art-2026.jpg",
+   "cover": null,
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "MyAnimeList",
@@ -1885,7 +2164,16 @@
     "manga",
     "games"
    ],
-   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798200032-b441dfd26b5fa2f929f423cb2c796102.jpeg"
+   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798200032-b441dfd26b5fa2f929f423cb2c796102.jpeg",
+   "cover": {
+    "title": "Playing Death Games to Put Food on the Table",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx163222-MyUDVSO7xxf1.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx163222-MyUDVSO7xxf1.jpg",
+    "color": "",
+    "link": "https://anilist.co/manga/163222"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1896,7 +2184,16 @@
    "topics": [
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/960x540/018401e2d1/i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real-world-too-2nd-season.jpg"
+   "image": "https://a.storyblok.com/f/178900/960x540/018401e2d1/i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real-world-too-2nd-season.jpg",
+   "cover": {
+    "title": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx153845-C47aoKy7wf19.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx153845-C47aoKy7wf19.jpg",
+    "color": "#86281a",
+    "link": "https://anilist.co/anime/153845"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1907,7 +2204,16 @@
    "topics": [
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/960x540/43c5aff5bb/promise-me-the-spotlight.jpg"
+   "image": "https://a.storyblok.com/f/178900/960x540/43c5aff5bb/promise-me-the-spotlight.jpg",
+   "cover": {
+    "title": "Promise Me the Spotlight",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx159158-93jZ3B2oKj5V.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx159158-93jZ3B2oKj5V.jpg",
+    "color": "#e46b5d",
+    "link": "https://anilist.co/manga/159158"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1918,7 +2224,16 @@
    "topics": [
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/1460x821/51582d9753/the-cat-and-the-dragon-season-2.jpg"
+   "image": "https://a.storyblok.com/f/178900/1460x821/51582d9753/the-cat-and-the-dragon-season-2.jpg",
+   "cover": {
+    "title": "The Cat and the Dragon",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186863-AO4efoB8HuzA.png",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186863-AO4efoB8HuzA.png",
+    "color": "#e4e45d",
+    "link": "https://anilist.co/anime/186863"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1930,7 +2245,16 @@
     "anime",
     "music"
    ],
-   "image": "https://a.storyblok.com/f/178900/960x540/760c5575a6/i-lost-my-adventurers-license-but-its-fine-because-i-have-an-adorable-daughter-now.jpg"
+   "image": "https://a.storyblok.com/f/178900/960x540/760c5575a6/i-lost-my-adventurers-license-but-its-fine-because-i-have-an-adorable-daughter-now.jpg",
+   "cover": {
+    "title": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205430-IHRAUif90fki.png",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205430-IHRAUif90fki.png",
+    "color": "#e4d6ae",
+    "link": "https://anilist.co/anime/205430"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "MyAnimeList",
@@ -1941,7 +2265,16 @@
    "topics": [
     "manga"
    ],
-   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798176798-b896c37aee31770a6cb2c8c4fe302592.jpeg"
+   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798176798-b896c37aee31770a6cb2c8c4fe302592.jpeg",
+   "cover": {
+    "title": "A Ninja and an Assassin Under One Roof",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx131538-5igmwHriKuE1.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx131538-5igmwHriKuE1.jpg",
+    "color": "#e45d78",
+    "link": "https://anilist.co/manga/131538"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1953,7 +2286,10 @@
     "manga"
    ],
    "image": "",
-   "image_checked": 1798621166
+   "image_checked": 1798621166,
+   "cover": null,
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1965,7 +2301,16 @@
     "anime",
     "music"
    ],
-   "image": "https://a.storyblok.com/f/178900/960x540/9c374d32c9/mera-death-trailer-3.png"
+   "image": "https://a.storyblok.com/f/178900/960x540/9c374d32c9/mera-death-trailer-3.png",
+   "cover": {
+    "title": "Mera×Death: Shinigami to Boku no Ijou na Koi",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217433-VXjZRnGfZLE6.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217433-VXjZRnGfZLE6.jpg",
+    "color": "#50d6f1",
+    "link": "https://anilist.co/anime/217433"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1977,7 +2322,16 @@
     "manga",
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/960x540/305bd38a7b/otaku-vampire-love-bite-header.jpg"
+   "image": "https://a.storyblok.com/f/178900/960x540/305bd38a7b/otaku-vampire-love-bite-header.jpg",
+   "cover": {
+    "title": "Otaku Vampire’s Love Bite",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx219477-hQWk62tfViUG.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219477-hQWk62tfViUG.jpg",
+    "color": "#e4d693",
+    "link": "https://anilist.co/anime/219477"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -1989,7 +2343,16 @@
     "manga",
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/1460x821/d17b65acb7/otherworldly_munchkin_serena_sherwood_header.jpg"
+   "image": "https://a.storyblok.com/f/178900/1460x821/d17b65acb7/otherworldly_munchkin_serena_sherwood_header.jpg",
+   "cover": {
+    "title": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx183960-XTQoLFgmd8KL.png",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx183960-XTQoLFgmd8KL.png",
+    "color": "#c91aff",
+    "link": "https://anilist.co/anime/183960"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -2000,7 +2363,16 @@
    "topics": [
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/1460x821/a7507d6899/arcanadea_ermeda_header.jpg"
+   "image": "https://a.storyblok.com/f/178900/1460x821/a7507d6899/arcanadea_ermeda_header.jpg",
+   "cover": {
+    "title": "ARCANADEA",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185697-hAEKGqiaUF2N.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185697-hAEKGqiaUF2N.jpg",
+    "color": "#5dbbf1",
+    "link": "https://anilist.co/anime/185697"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -2011,7 +2383,10 @@
    "topics": [
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/1460x821/9366acc1f3/the-demons-are-planning-something-good.jpg"
+   "image": "https://a.storyblok.com/f/178900/1460x821/9366acc1f3/the-demons-are-planning-something-good.jpg",
+   "cover": null,
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -2022,7 +2397,16 @@
    "topics": [
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/960x540/10ebc8bd7d/fall-in-love-you-false-angels-header.jpg"
+   "image": "https://a.storyblok.com/f/178900/960x540/10ebc8bd7d/fall-in-love-you-false-angels-header.jpg",
+   "cover": {
+    "title": "Fall in Love, You False Angels",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213131-8Kksqofy66fL.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213131-8Kksqofy66fL.jpg",
+    "color": "#ff93ae",
+    "link": "https://anilist.co/anime/213131"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -2033,7 +2417,10 @@
    "topics": [
     "music"
    ],
-   "image": "https://a.storyblok.com/f/178900/960x540/d8a355ea0d/nobuhiko-okamoto-akakute-aoi-mv.jpg"
+   "image": "https://a.storyblok.com/f/178900/960x540/d8a355ea0d/nobuhiko-okamoto-akakute-aoi-mv.jpg",
+   "cover": null,
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -2045,7 +2432,16 @@
     "anime",
     "music"
    ],
-   "image": "https://a.storyblok.com/f/178900/960x540/fad3eb98c4/tsunomaki-watame-nia-liston-collab-mv.jpg"
+   "image": "https://a.storyblok.com/f/178900/960x540/fad3eb98c4/tsunomaki-watame-nia-liston-collab-mv.jpg",
+   "cover": {
+    "title": "Nia Liston: The Merciless Maiden",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206949-4HYI3YuP0eLI.png",
+    "color": "#f15dbb",
+    "link": "https://anilist.co/anime/206949"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -2056,7 +2452,16 @@
    "topics": [
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/960x540/8693b0836a/latair-the-earth-header.jpg"
+   "image": "https://a.storyblok.com/f/178900/960x540/8693b0836a/latair-the-earth-header.jpg",
+   "cover": {
+    "title": "Chikyuu no Latair",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198408-LAwH4Bbk3xkp.png",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198408-LAwH4Bbk3xkp.png",
+    "color": "#e48650",
+    "link": "https://anilist.co/anime/198408"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -2067,7 +2472,16 @@
    "topics": [
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/1920x1080/6d61adf45f/so-what-s-wrong-with-getting-reborn-as-a-goblin.png"
+   "image": "https://a.storyblok.com/f/178900/1920x1080/6d61adf45f/so-what-s-wrong-with-getting-reborn-as-a-goblin.png",
+   "cover": {
+    "title": "So What's Wrong with Getting Reborn as a Goblin?",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209219-3yhKlRx0LX3p.jpg",
+    "color": "#a1c950",
+    "link": "https://anilist.co/anime/209219"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -2078,7 +2492,16 @@
    "topics": [
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/960x540/5e27258e83/the-laid-off-cheat-granting-mage.png"
+   "image": "https://a.storyblok.com/f/178900/960x540/5e27258e83/the-laid-off-cheat-granting-mage.png",
+   "cover": {
+    "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
+    "color": "#f1e4c9",
+    "link": "https://anilist.co/anime/207329"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Crunchyroll News",
@@ -2089,7 +2512,16 @@
    "topics": [
     "anime"
    ],
-   "image": "https://a.storyblok.com/f/178900/1200x675/5bfd8423a9/a_returners_magic_should_be_special_season3_announcement_header.jpg"
+   "image": "https://a.storyblok.com/f/178900/1200x675/5bfd8423a9/a_returners_magic_should_be_special_season3_announcement_header.jpg",
+   "cover": {
+    "title": "A Returner's Magic Should Be Special",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx163142-RjFeJrTnDA2B.png",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx163142-RjFeJrTnDA2B.png",
+    "color": "#e46b1a",
+    "link": "https://anilist.co/anime/163142"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   },
   {
    "source": "Anime Herald",
@@ -2100,7 +2532,16 @@
    "topics": [
     "anime"
    ],
-   "image": "https://www-animeherald-com.exactdn.com/wp-content/uploads/2026/12/Black-Clover-001-202612222-1024x576.jpg?strip=all"
+   "image": "https://www-animeherald-com.exactdn.com/wp-content/uploads/2026/12/Black-Clover-001-202612222-1024x576.jpg?strip=all",
+   "cover": {
+    "title": "Black Clover",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx97940-fyh8o7gNbha0.png",
+    "color": "#d6c96b",
+    "link": "https://anilist.co/anime/97940"
+   },
+   "cover_checked": 1798624383,
+   "cover_rules": 2
   }
  ]
 }
