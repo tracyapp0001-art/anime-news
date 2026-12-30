@@ -1,25 +1,25 @@
 {
- "updated": 1798660417,
+ "updated": 1798663645,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798660417
+   "last_ok": 1798663645
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798660417
+   "last_ok": 1798663645
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798660417
+   "last_ok": 1798663645
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798660417
+   "last_ok": 1798663645
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798660417
+   "last_ok": 1798663645
   }
  },
  "stories": [
@@ -33,7 +33,6 @@
     "manga"
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHE/cms/news.10/245191/omori.jpg",
-   "image_checked": 1798660419,
    "cover": {
     "title": "OMORI",
     "small": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx171695-L87NLWyHdnt0.jpg",
@@ -42,7 +41,8 @@
     "link": "https://anilist.co/manga/171695"
    },
    "cover_checked": 1798660420,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798660419
   },
   {
    "source": "Anime News Network",
