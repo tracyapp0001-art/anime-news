@@ -1,28 +1,72 @@
 {
- "updated": 1798646013,
+ "updated": 1798649471,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798646013
+   "last_ok": 1798649471
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798646013
+   "last_ok": 1798649471
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798646013
+   "last_ok": 1798649471
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798646013
+   "last_ok": 1798649471
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798646013
+   "last_ok": 1798649471
   }
  },
  "stories": [
+  {
+   "source": "Crunchyroll News",
+   "title": "Year in Review: Our Favorite Video Games, Moments & More From 2026",
+   "link": "https://crunchyroll.com/news/features/2026/12/30/favorite-video-games-2026-crunchyroll-news",
+   "published": 1798646400,
+   "excerpt": "We are so back (in Hyrule) baby!",
+   "topics": [
+    "games"
+   ],
+   "image": "https://a.storyblok.com/f/178900/1920x1080/101488ccd7/thelegendofzeldaocarinaoftime_46.jpg",
+   "cover": null,
+   "cover_checked": 1798649476,
+   "cover_rules": 2
+  },
+  {
+   "source": "Anime News Network",
+   "title": "Mobile Suit Gundam Battle Operation 2 Game Ends Service, Gets Offline Version",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-30/mobile-suit-gundam-battle-operation-2-game-ends-service-gets-offline-version/.245348",
+   "published": 1798646400,
+   "excerpt": "",
+   "topics": [
+    "games"
+   ],
+   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH5/cms/news.6/198492/gundam-battle-operation-2.jpg",
+   "image_checked": 1798649474,
+   "cover": null,
+   "cover_checked": 1798649476,
+   "cover_rules": 2
+  },
+  {
+   "source": "Anime News Network",
+   "title": "K MANGA Reports Data Breach for 3rd-Party Service KARTE",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-30/k-manga-reports-data-breach-for-3rd-party-service-karte/.245339",
+   "published": 1798642842,
+   "excerpt": "",
+   "topics": [
+    "manga"
+   ],
+   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gDO/cms/news.6/196121/k-manga_icon.jpg",
+   "image_checked": 1798649474,
+   "cover": null,
+   "cover_checked": 1798649476,
+   "cover_rules": 2
+  },
   {
    "source": "Anime Corner",
    "title": "The Guy She Was Interested In Wasn't a Guy at All Episode 1 Preview Images, Synopsis, Staff Revealed",
