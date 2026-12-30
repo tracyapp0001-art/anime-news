@@ -1,28 +1,45 @@
 {
- "updated": 1798663645,
+ "updated": 1798667045,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798663645
+   "last_ok": 1798667045
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798663645
+   "last_ok": 1798667045
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798663645
+   "last_ok": 1798667045
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798663645
+   "last_ok": 1798667045
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798663645
+   "last_ok": 1798667045
   }
  },
  "stories": [
+  {
+   "source": "Anime Corner",
+   "title": "Interview: Macross Creator Shoji Kawamori on Modern Anime - \"I Think Originality Has Decreased\"",
+   "link": "https://animecorner.me/interview-shoji-kawamori-macross-labyrinth-manga-barcelona-2026/",
+   "published": 1798664017,
+   "excerpt": "Macross creator Shoji Kawamori spoke with us at Manga Barcelona about originality in modern anime and the idea behind his film Labyrinth.",
+   "topics": [
+    "manga",
+    "anime",
+    "film"
+   ],
+   "image": "https://static.animecorner.me/2026/12/1798653327-5014785397fdf5bdf16ddc638838f757.png",
+   "image_checked": 1798667047,
+   "cover": null,
+   "cover_checked": 1798667048,
+   "cover_rules": 2
+  },
   {
    "source": "Anime News Network",
    "title": "OMORI Manga Switches to Bimonthly Serialization",
