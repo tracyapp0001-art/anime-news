@@ -1,25 +1,25 @@
 {
- "updated": 1798670658,
+ "updated": 1798674051,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798670658
+   "last_ok": 1798674051
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798670658
+   "last_ok": 1798674051
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798670658
+   "last_ok": 1798674051
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798670658
+   "last_ok": 1798674051
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798670658
+   "last_ok": 1798674051
   }
  },
  "stories": [
@@ -33,7 +33,6 @@
     "manga"
    ],
    "image": "https://static.animecorner.me/2026/12/1798639327-7fffeefb5a597ce6de6b05374523027c.jpg",
-   "image_checked": 1798670660,
    "cover": {
     "title": "The Apothecary Diaries",
     "small": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx99026-5Eg650WAd9Rj.jpg",
@@ -42,7 +41,8 @@
     "link": "https://anilist.co/manga/99026"
    },
    "cover_checked": 1798670668,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798670660
   },
   {
    "source": "Anime News Network",
@@ -56,10 +56,10 @@
     "games"
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ3/herald/204326/couple-drifitng-in-the-wind.jpg",
-   "image_checked": 1798670660,
    "cover": null,
    "cover_checked": 1798670668,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798670660
   },
   {
    "source": "Anime News Network",
@@ -71,10 +71,10 @@
     "manga"
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH8/cms/news.10/245354/hamkde6baaagzo5.jpg",
-   "image_checked": 1798670660,
    "cover": null,
    "cover_checked": 1798670668,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798670660
   },
   {
    "source": "Anime Corner",
