@@ -1,28 +1,49 @@
 {
- "updated": 1798656836,
+ "updated": 1798660417,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798656836
+   "last_ok": 1798660417
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798656836
+   "last_ok": 1798660417
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798656836
+   "last_ok": 1798660417
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798656836
+   "last_ok": 1798660417
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798656836
+   "last_ok": 1798660417
   }
  },
  "stories": [
+  {
+   "source": "Anime News Network",
+   "title": "OMORI Manga Switches to Bimonthly Serialization",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-30/omori-manga-switches-to-bimonthly-serialization/.245191",
+   "published": 1798657200,
+   "excerpt": "",
+   "topics": [
+    "manga"
+   ],
+   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHE/cms/news.10/245191/omori.jpg",
+   "image_checked": 1798660419,
+   "cover": {
+    "title": "OMORI",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx171695-L87NLWyHdnt0.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx171695-L87NLWyHdnt0.jpg",
+    "color": "",
+    "link": "https://anilist.co/manga/171695"
+   },
+   "cover_checked": 1798660420,
+   "cover_rules": 2
+  },
   {
    "source": "Anime News Network",
    "title": "March on Earth's Mikase Hayashi Launches New Manga in January",
@@ -33,10 +54,10 @@
     "manga"
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gC7/cms/news.10/245199/aowamegutte.jpg",
-   "image_checked": 1798656838,
    "cover": null,
    "cover_checked": 1798656839,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798656838
   },
   {
    "source": "Anime News Network",
