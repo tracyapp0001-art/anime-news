@@ -1,25 +1,25 @@
 {
- "updated": 1798624381,
+ "updated": 1798624553,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798624381
+   "last_ok": 1798624553
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798624381
+   "last_ok": 1798624553
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798624381
+   "last_ok": 1798624553
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798624381
+   "last_ok": 1798624553
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798624381
+   "last_ok": 1798624553
   }
  },
  "stories": [
@@ -1479,7 +1479,6 @@
     "manga"
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g30/cms/news.3/157904/under-ninja.jpg",
-   "image_checked": 1798621166,
    "cover": {
     "title": "Under Ninja",
     "small": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx103890-jUpMZluhZceu.png",
@@ -1488,7 +1487,8 @@
     "link": "https://anilist.co/manga/103890"
    },
    "cover_checked": 1798624383,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798621166
   },
   {
    "source": "Crunchyroll News",
@@ -2051,10 +2051,10 @@
     "anime"
    ],
    "image": "",
-   "image_checked": 1798621166,
    "cover": null,
    "cover_checked": 1798624383,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798621166
   },
   {
    "source": "Crunchyroll News",
@@ -2286,10 +2286,10 @@
     "manga"
    ],
    "image": "",
-   "image_checked": 1798621166,
    "cover": null,
    "cover_checked": 1798624383,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798621166
   },
   {
    "source": "Crunchyroll News",
