@@ -1,28 +1,43 @@
 {
- "updated": 1798652844,
+ "updated": 1798656836,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798652844
+   "last_ok": 1798656836
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798652844
+   "last_ok": 1798656836
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798652844
+   "last_ok": 1798656836
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798652844
+   "last_ok": 1798656836
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798652844
+   "last_ok": 1798656836
   }
  },
  "stories": [
+  {
+   "source": "Anime News Network",
+   "title": "March on Earth's Mikase Hayashi Launches New Manga in January",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-30/march-on-earth-mikase-hayashi-launches-new-manga-in-january/.245199",
+   "published": 1798653600,
+   "excerpt": "",
+   "topics": [
+    "manga"
+   ],
+   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gC7/cms/news.10/245199/aowamegutte.jpg",
+   "image_checked": 1798656838,
+   "cover": null,
+   "cover_checked": 1798656839,
+   "cover_rules": 2
+  },
   {
    "source": "Anime News Network",
    "title": "Duel Masters GT Manga Launches 4th Part 'Girls of Traversal'",
@@ -33,7 +48,6 @@
     "manga"
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g70/cms/news.10/245349/duel-masters-gt-part-4.jpg",
-   "image_checked": 1798652847,
    "cover": {
     "title": "Duel Masters GT: Gear of the Twin heart",
     "small": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx218034-wkXdZIjJXJPx.jpg",
@@ -42,7 +56,8 @@
     "link": "https://anilist.co/manga/218034"
    },
    "cover_checked": 1798652847,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798652847
   },
   {
    "source": "Crunchyroll News",
