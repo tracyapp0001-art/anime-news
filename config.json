@@ -1,0 +1,40 @@
+{
+  "site_name": "Kawaraban",
+  "tagline": "Anime and manga news from many outlets, on one page",
+  "site_url": "",
+  "contact_email": "",
+  "timezone": "UTC",
+  "keep_days": 14,
+  "excerpt_length": 160,
+  "covers": true,
+  "feeds": [
+    {
+      "name": "Crunchyroll News",
+      "home": "https://www.crunchyroll.com/news",
+      "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/en-US/rss",
+      "skip_titles": ["Crunchyroll News Puzzles"]
+    },
+    {
+      "name": "MyAnimeList",
+      "home": "https://myanimelist.net/news",
+      "url": "https://myanimelist.net/rss/news.xml"
+    },
+    {
+      "name": "Anime Corner",
+      "home": "https://animecorner.me",
+      "url": "https://animecorner.me/feed/"
+    },
+    {
+      "name": "Anime Herald",
+      "home": "https://www.animeherald.com",
+      "url": "https://animeherald.com/feed"
+    },
+    {
+      "name": "Anime News Network",
+      "home": "https://www.animenewsnetwork.com",
+      "url": "https://www.animenewsnetwork.com/news/rss.xml?ann-edition=us",
+      "excerpt": false,
+      "max_share": 0.4
+    }
+  ]
+}

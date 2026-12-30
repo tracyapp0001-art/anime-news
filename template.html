@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{SITE_NAME}}: {{TAGLINE}}</title>
+<meta name="description" content="{{TAGLINE}}">
+<meta property="og:title" content="{{SITE_NAME}}">
+<meta property="og:description" content="{{TAGLINE}}">
+<meta name="theme-color" content="#231d57">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-updated="{{UPDATED_SECONDS}}">
+<a class="skip" href="#news">Skip to the news</a>
+<header class="wrap masthead">
+  <h1>{{SITE_NAME}}</h1>
+  <p>{{TAGLINE}}. Last checked {{UPDATED}}.</p>
+</header>
+<nav class="tools" aria-label="Filter the news">
+  <div class="wrap">
+    <div class="topics" role="group" aria-label="Topic">{{TOPICS}}</div>
+    <input type="search" id="search" placeholder="Search a title or series" aria-label="Search the news">
+  </div>
+</nav>
+<main id="news">
+{{TOP}}
+{{DAYS}}
+<p class="wrap empty" id="nothing" hidden>No stories match. Try another word, or choose “All news”.</p>
+</main>
+<footer>
+  <div class="wrap">
+    <h2>Where the news comes from</h2>
+    <ul>{{SOURCES}}</ul>
+    <p>Every headline links to the outlet that reported it, and the articles and photos belong to them.{{COVERS}}{{CONTACT}}</p>
+  </div>
+</footer>
+<button type="button" id="fresh" hidden>New stories are in. Show them</button>
+<script src="app.js"></script>
+</body>
+</html>
