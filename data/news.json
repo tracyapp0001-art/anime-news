@@ -1,28 +1,94 @@
 {
- "updated": 1798624713,
+ "updated": 1798626476,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798624713
+   "last_ok": 1798626476
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798624713
+   "last_ok": 1798626476
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798624713
+   "last_ok": 1798626476
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798624713
+   "last_ok": 1798626476
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798624713
+   "last_ok": 1798626476
   }
  },
  "stories": [
+  {
+   "source": "Anime News Network",
+   "title": "Shunji Etō's New Manga Launches on WEBTOON in 9 Languages",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-30/shunji-eto-new-manga-launches-on-webtoon-in-9-languages/.245280",
+   "published": 1798623502,
+   "excerpt": "",
+   "topics": [
+    "manga"
+   ],
+   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIG/cms/news.10/245280/ansatsuyuusha.jpg",
+   "image_checked": 1798626478,
+   "cover": null,
+   "cover_checked": 1798626484,
+   "cover_rules": 2
+  },
+  {
+   "source": "Anime News Network",
+   "title": "Akira Akatsuki to End Glico With Landmines Manga on January 8",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-30/akira-akatsuki-to-end-glico-with-landmines-manga-on-january-8/.245292",
+   "published": 1798623158,
+   "excerpt": "",
+   "topics": [
+    "manga"
+   ],
+   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD9/cms/news.10/245292/jiraiglico-mangavol01.jpg",
+   "image_checked": 1798626478,
+   "cover": null,
+   "cover_checked": 1798626484,
+   "cover_rules": 2
+  },
+  {
+   "source": "Anime News Network",
+   "title": "'Dōshi Shōjo yo, Teki o Ute' Manga About Female WW2 Soviet Sniper Enters Last Arc",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-30/doshi-shojo-yo-teki-o-ute-manga-about-female-ww2-soviet-sniper-enters-last-arc/.245341",
+   "published": 1798622785,
+   "excerpt": "",
+   "topics": [
+    "manga"
+   ],
+   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFF/cms/news.10/245341/doushishoujoyo.jpg",
+   "image_checked": 1798626478,
+   "cover": null,
+   "cover_checked": 1798626484,
+   "cover_rules": 2
+  },
+  {
+   "source": "Anime News Network",
+   "title": "The Fed-Up Office Lady Wants to Serve the Villainess Manga to End in Volume 8",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-30/the-fed-up-office-lady-wants-to-serve-the-villainess-manga-to-end-in-volume-8/.245340",
+   "published": 1798622381,
+   "excerpt": "",
+   "topics": [
+    "manga"
+   ],
+   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ3/cms/news.8/221143/the-fed-up-office-lady.jpg",
+   "image_checked": 1798626478,
+   "cover": {
+    "title": "The Fed-Up Office Lady Wants to Serve the Villainess",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx154008-8ePItZG91GWX.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx154008-8ePItZG91GWX.jpg",
+    "color": "#5daef1",
+    "link": "https://anilist.co/manga/154008"
+   },
+   "cover_checked": 1798626484,
+   "cover_rules": 2
+  },
   {
    "source": "Anime News Network",
    "title": "Kou Fumimura's Manga Lover Manga Ends",
