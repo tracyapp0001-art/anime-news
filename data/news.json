@@ -1,25 +1,25 @@
 {
- "updated": 1798681275,
+ "updated": 1798684181,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798681275
+   "last_ok": 1798684181
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798681275
+   "last_ok": 1798684181
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798681275
+   "last_ok": 1798684181
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798681275
+   "last_ok": 1798684181
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798681275
+   "last_ok": 1798684181
   }
  },
  "stories": [
@@ -34,10 +34,10 @@
     "music"
    ],
    "image": "https://static.animecorner.me/2026/12/1798678596-778bea7f87bcd284c4322bc667391349-1024x576.png",
-   "image_checked": 1798681277,
    "cover": null,
    "cover_checked": 1798681278,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798681277
   },
   {
    "source": "Anime Corner",
