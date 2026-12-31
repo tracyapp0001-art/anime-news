@@ -1,28 +1,44 @@
 {
- "updated": 1798676104,
+ "updated": 1798681275,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798676104
+   "last_ok": 1798681275
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798676104
+   "last_ok": 1798681275
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798676104
+   "last_ok": 1798681275
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798676104
+   "last_ok": 1798681275
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798676104
+   "last_ok": 1798681275
   }
  },
  "stories": [
+  {
+   "source": "Anime Corner",
+   "title": "The Fall 2026 Anime That Never Won a Week but Never Left the Top Ten",
+   "link": "https://animecorner.me/fall-2026-anime-never-won-a-week-never-left-top-ten/",
+   "published": 1798678657,
+   "excerpt": "Four Fall 2026 anime made the top ten in all 12 of Anime Corner’s weekly polls without a single win, including Black Clover Season 2.",
+   "topics": [
+    "anime",
+    "music"
+   ],
+   "image": "https://static.animecorner.me/2026/12/1798678596-778bea7f87bcd284c4322bc667391349-1024x576.png",
+   "image_checked": 1798681277,
+   "cover": null,
+   "cover_checked": 1798681278,
+   "cover_rules": 2
+  },
   {
    "source": "Anime Corner",
    "title": "The Apothecary Diaries Author Hyuganatsu Talks Maomao and Romance: \"She Has Other Priorities\"",
