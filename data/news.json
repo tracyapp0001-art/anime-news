@@ -1,28 +1,101 @@
 {
- "updated": 1798732334,
+ "updated": 1798735951,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798732334
+   "last_ok": 1798735951
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798732334
+   "last_ok": 1798735951
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798732334
+   "last_ok": 1798735951
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798732334
+   "last_ok": 1798735951
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798732334
+   "last_ok": 1798735951
   }
  },
  "stories": [
+  {
+   "source": "Anime Corner",
+   "title": "Frieren, BokuYaba, My Hero Academia, Demon Slayer and More Celebrate New Year 2027 With Anime and Manga Illustrations",
+   "link": "https://animecorner.me/anime-manga-new-year-2027-illustrations/",
+   "published": 1798734241,
+   "excerpt": "Anime studios, manga artists and series including Frieren, My Hero Academia and Demon Slayer welcome 2027 with New Year’s illustrations.",
+   "topics": [
+    "manga",
+    "anime"
+   ],
+   "image": "https://static.animecorner.me/2026/12/1798732244-d5ca9c05b5543c57f0318b2f95b2687a-1024x536.png",
+   "image_checked": 1798735954,
+   "cover": {
+    "title": "My Hero Academia",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21459-nYh85uj2Fuwr.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21459-nYh85uj2Fuwr.jpg",
+    "color": "#f1d643",
+    "link": "https://anilist.co/anime/21459"
+   },
+   "cover_checked": 1798735955,
+   "cover_rules": 2
+  },
+  {
+   "source": "Crunchyroll News",
+   "title": "Jack-of-All-Trades, Party of None Season 2 Anime Premieres in July 2027",
+   "link": "https://crunchyroll.com/news/latest/2026/12/31/jack-of-all-trades-party-of-none-season-2-anime-july-2027-premiere",
+   "published": 1798733580,
+   "excerpt": "Teaser art for the new season was also released",
+   "topics": [
+    "anime"
+   ],
+   "image": "https://a.storyblok.com/f/178900/1920x1080/28bb2ff53a/jack_of_all_trades_party_of_none_episode12_header.jpg",
+   "cover": {
+    "title": "Jack-of-All-Trades, Party of None",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187264-wjwbVdnynbbu.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187264-wjwbVdnynbbu.jpg",
+    "color": "#d61a50",
+    "link": "https://anilist.co/anime/187264"
+   },
+   "cover_checked": 1798735955,
+   "cover_rules": 2
+  },
+  {
+   "source": "Crunchyroll News",
+   "title": "10 Best Anime Moments of 2026 to Ring in the New Year",
+   "link": "https://crunchyroll.com/news/features/2026/12/31/best-anime-moments-2026",
+   "published": 1798732800,
+   "excerpt": "2026 was all about transformation, especially in anime",
+   "topics": [
+    "anime"
+   ],
+   "image": "https://a.storyblok.com/f/178900/960x540/f10dd45eb5/witch-hat-atelier-episode-4.jpg",
+   "cover": null,
+   "cover_checked": 1798735955,
+   "cover_rules": 2
+  },
+  {
+   "source": "Crunchyroll News",
+   "title": "Fate/EXTRA Record Game Shares Opening Movie, Theme Song Details, Anime Short",
+   "link": "https://crunchyroll.com/news/latest/2026/12/31/fate-extra-record-game-opening-movie-theme-song",
+   "published": 1798732800,
+   "excerpt": "The game is scheduled for release on January 28, 2027",
+   "topics": [
+    "anime",
+    "film",
+    "music",
+    "games"
+   ],
+   "image": "https://a.storyblok.com/f/178900/1280x720/8e219c1855/fate-extra-record-opening-movie.png",
+   "cover": null,
+   "cover_checked": 1798735955,
+   "cover_rules": 2
+  },
   {
    "source": "Crunchyroll News",
    "title": "MONOGATARI Series OFF & MONSTER Season Wazamonogatari Karen Ogre Anime Available to Stream on Crunchyroll",
@@ -53,7 +126,6 @@
     "anime"
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gPJ/cms/news.10/245357/jack-s2-teaser.jpg",
-   "image_checked": 1798732338,
    "cover": {
     "title": "Jack-of-All-Trades, Party of None",
     "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187264-wjwbVdnynbbu.jpg",
@@ -62,7 +134,8 @@
     "link": "https://anilist.co/anime/187264"
    },
    "cover_checked": 1798732340,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798732338
   },
   {
    "source": "Crunchyroll News",
@@ -96,10 +169,10 @@
     "games"
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH0/youtube/dgvKeSUqOSQ.jpg",
-   "image_checked": 1798732338,
    "cover": null,
    "cover_checked": 1798732340,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798732338
   },
   {
    "source": "Anime Corner",
@@ -112,7 +185,6 @@
     "film"
    ],
    "image": "https://static.animecorner.me/2026/12/1798726949-b74087175c18d7e20afdaeb9d1ee3216.png",
-   "image_checked": 1798728944,
    "cover": {
     "title": "BanG Dream! Ave Mujica: prima aurora",
     "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197543-UhIhht4Gku8z.png",
@@ -121,7 +193,8 @@
     "link": "https://anilist.co/anime/197543"
    },
    "cover_checked": 1798732340,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798728944
   },
   {
    "source": "Crunchyroll News",
@@ -402,7 +475,7 @@
    ],
    "image": "https://a.storyblok.com/f/178900/1920x1080/101488ccd7/thelegendofzeldaocarinaoftime_46.jpg",
    "cover": null,
-   "cover_checked": 1798649476,
+   "cover_checked": 1798735955,
    "cover_rules": 2
   },
   {
@@ -416,7 +489,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH5/cms/news.6/198492/gundam-battle-operation-2.jpg",
    "cover": null,
-   "cover_checked": 1798649476,
+   "cover_checked": 1798735955,
    "cover_rules": 2,
    "image_checked": 1798649474
   },
@@ -431,7 +504,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gDO/cms/news.6/196121/k-manga_icon.jpg",
    "cover": null,
-   "cover_checked": 1798649476,
+   "cover_checked": 1798735955,
    "cover_rules": 2,
    "image_checked": 1798649474
   },
