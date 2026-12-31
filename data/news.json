@@ -1,25 +1,25 @@
 {
- "updated": 1798756922,
+ "updated": 1798760361,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798756922
+   "last_ok": 1798760361
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798756922
+   "last_ok": 1798760361
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798756922
+   "last_ok": 1798760361
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798756922
+   "last_ok": 1798760361
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798756922
+   "last_ok": 1798760361
   }
  },
  "stories": [
@@ -400,7 +400,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ3/herald/204326/couple-drifitng-in-the-wind.jpg",
    "cover": null,
-   "cover_checked": 1798670668,
+   "cover_checked": 1798760363,
    "cover_rules": 2,
    "image_checked": 1798670660
   },
@@ -415,7 +415,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH8/cms/news.10/245354/hamkde6baaagzo5.jpg",
    "cover": null,
-   "cover_checked": 1798670668,
+   "cover_checked": 1798760363,
    "cover_rules": 2,
    "image_checked": 1798670660
   },
