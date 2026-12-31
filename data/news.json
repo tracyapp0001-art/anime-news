@@ -1,25 +1,25 @@
 {
- "updated": 1798743002,
+ "updated": 1798746447,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798743002
+   "last_ok": 1798746447
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798743002
+   "last_ok": 1798746447
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798743002
+   "last_ok": 1798746447
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798743002
+   "last_ok": 1798746447
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798743002
+   "last_ok": 1798746447
   }
  },
  "stories": [
@@ -468,7 +468,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gC7/cms/news.10/245199/aowamegutte.jpg",
    "cover": null,
-   "cover_checked": 1798656839,
+   "cover_checked": 1798746449,
    "cover_rules": 2,
    "image_checked": 1798656838
   },
