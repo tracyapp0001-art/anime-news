@@ -1,28 +1,50 @@
 {
- "updated": 1798725653,
+ "updated": 1798728939,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798725653
+   "last_ok": 1798728939
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798725653
+   "last_ok": 1798728939
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798725653
+   "last_ok": 1798728939
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798725653
+   "last_ok": 1798728939
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798725653
+   "last_ok": 1798728939
   }
  },
  "stories": [
+  {
+   "source": "Anime Corner",
+   "title": "REVIEW: Ave Mujica prima aurora Movie Was More Than Just \"Could've been an Email\"",
+   "link": "https://animecorner.me/review-ave-mujica-prima-aurora-movie-was-more-than-just-couldve-been-an-email/",
+   "published": 1798727196,
+   "excerpt": "Ave Mujica prima aurora anime movie was more than just something that could've been…",
+   "topics": [
+    "anime",
+    "film"
+   ],
+   "image": "https://static.animecorner.me/2026/12/1798726949-b74087175c18d7e20afdaeb9d1ee3216.png",
+   "image_checked": 1798728944,
+   "cover": {
+    "title": "BanG Dream! Ave Mujica: prima aurora",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197543-UhIhht4Gku8z.png",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197543-UhIhht4Gku8z.png",
+    "color": "#4393e4",
+    "link": "https://anilist.co/anime/197543"
+   },
+   "cover_checked": 1798728944,
+   "cover_rules": 2
+  },
   {
    "source": "Crunchyroll News",
    "title": "MONOGATARI Series OFF & MONSTER Season Anime Announces Yoimonogatari: Mayoi Snail Special Episode",
@@ -53,7 +75,6 @@
     "anime"
    ],
    "image": "https://static.animecorner.me/2026/12/1798723162-b0db6cd793163f599f1722bd9f73a69f.png",
-   "image_checked": 1798725655,
    "cover": {
     "title": "Monogatari Series Second Season",
     "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx17074-xMhVAZsEDH66.png",
@@ -62,7 +83,8 @@
     "link": "https://anilist.co/anime/17074"
    },
    "cover_checked": 1798725658,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798725655
   },
   {
    "source": "MyAnimeList",
@@ -95,7 +117,6 @@
     "anime"
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHA/cms/news.10/244241/monogatari-kv.png.jpg",
-   "image_checked": 1798725655,
    "cover": {
     "title": "Yoimonogatari",
     "small": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx143775-0wYwsxNSCBqI.jpg",
@@ -104,7 +125,8 @@
     "link": "https://anilist.co/manga/143775"
    },
    "cover_checked": 1798725658,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798725655
   },
   {
    "source": "Anime Corner",
