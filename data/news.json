@@ -1,28 +1,43 @@
 {
- "updated": 1798768162,
+ "updated": 1798772141,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798768162
+   "last_ok": 1798772141
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798768162
+   "last_ok": 1798772141
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798768162
+   "last_ok": 1798772141
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798768162
+   "last_ok": 1798772141
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798768162
+   "last_ok": 1798772141
   }
  },
  "stories": [
+  {
+   "source": "Anime Corner",
+   "title": "Voice Actor Junya Enoki Announces Marriage to TV Tokyo Announcer Yuka Takezaki",
+   "link": "https://animecorner.me/voice-actor-junya-enoki-announces-marriage-to-tv-tokyo-announcer-yuka-takezaki/",
+   "published": 1798769334,
+   "excerpt": "Voice actor Junya Enoki has announced his marriage to TV Tokyo announcer Yuka Takezaki.…",
+   "topics": [
+    "anime"
+   ],
+   "image": "https://static.animecorner.me/2027/01/1798768810-00f838ee153e0695553aa7f5b7e377ac.png",
+   "image_checked": 1798772143,
+   "cover": null,
+   "cover_checked": 1798772143,
+   "cover_rules": 2
+  },
   {
    "source": "Anime News Network",
    "title": "Live-Action City Hunter 2 Film to Stream on Netflix on April 10",
