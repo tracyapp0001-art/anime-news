@@ -1,28 +1,49 @@
 {
- "updated": 1798799250,
+ "updated": 1798802604,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798799250
+   "last_ok": 1798802604
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798799250
+   "last_ok": 1798802604
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798799250
+   "last_ok": 1798802604
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798799250
+   "last_ok": 1798802604
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798799250
+   "last_ok": 1798802604
   }
  },
  "stories": [
+  {
+   "source": "Anime Corner",
+   "title": "Mushoku Tensei Season 3 Cour 2 Reveals July 2027 Premiere and Orsted Teaser Visual",
+   "link": "https://animecorner.me/mushoku-tensei-season-3-cour-2-reveals-july-2027-premiere-and-orsted-teaser-visual/",
+   "published": 1798801242,
+   "excerpt": "Mushoku Tensei Season 3 Cour 2 will premiere in July 2027. The new teaser visual features the Dragon God Orsted ahead of his fight with Rudeus.",
+   "topics": [
+    "anime"
+   ],
+   "image": "https://static.animecorner.me/2027/01/1798801127-4c11b2cae1a4440b69950f142564cb5d-1024x576.png",
+   "image_checked": 1798802606,
+   "cover": {
+    "title": "Mushoku Tensei: Jobless Reincarnation",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx108465-1ANspF1EWyFx.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx108465-1ANspF1EWyFx.jpg",
+    "color": "#43a1e4",
+    "link": "https://anilist.co/anime/108465"
+   },
+   "cover_checked": 1798802606,
+   "cover_rules": 2
+  },
   {
    "source": "Anime Corner",
    "title": "Hitomi Owada and Yohei Azakami Announce Birth of First Child",
@@ -33,10 +54,10 @@
     "anime"
    ],
    "image": "https://static.animecorner.me/2027/01/1798797675-79685c06b749720aa19d5945009c857d.png",
-   "image_checked": 1798799252,
    "cover": null,
    "cover_checked": 1798799253,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798799252
   },
   {
    "source": "Anime News Network",
@@ -806,7 +827,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIG/cms/news.10/245280/ansatsuyuusha.jpg",
    "cover": null,
-   "cover_checked": 1798714312,
+   "cover_checked": 1798802606,
    "cover_rules": 2,
    "image_checked": 1798626478
   },
@@ -821,7 +842,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD9/cms/news.10/245292/jiraiglico-mangavol01.jpg",
    "cover": null,
-   "cover_checked": 1798714312,
+   "cover_checked": 1798802606,
    "cover_rules": 2,
    "image_checked": 1798626478
   },
@@ -836,7 +857,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFF/cms/news.10/245341/doushishoujoyo.jpg",
    "cover": null,
-   "cover_checked": 1798714312,
+   "cover_checked": 1798802606,
    "cover_rules": 2,
    "image_checked": 1798626478
   },
