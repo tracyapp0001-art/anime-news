@@ -1,28 +1,49 @@
 {
- "updated": 1798817245,
+ "updated": 1798820754,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798817245
+   "last_ok": 1798820754
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798817245
+   "last_ok": 1798820754
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798817245
+   "last_ok": 1798820754
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798817245
+   "last_ok": 1798820754
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798817245
+   "last_ok": 1798820754
   }
  },
  "stories": [
+  {
+   "source": "Crunchyroll News",
+   "title": "Everyone's Darling Has a Secret Anime Shares Idol-Filled Key Visual, Second Ending Theme Song",
+   "link": "https://crunchyroll.com/news/latest/2027/1/1/everyones-darling-has-a-secret-anime-key-visual-ending-theme-song",
+   "published": 1798818300,
+   "excerpt": "The rom-com adaptation premieres in April 2027",
+   "topics": [
+    "anime",
+    "music"
+   ],
+   "image": "https://a.storyblok.com/f/178900/960x540/b4747103ad/everyones-darling-has-a-secret-hero.png",
+   "cover": {
+    "title": "Everyone's Darling",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx194700-l9zfY5BbOt72.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx194700-l9zfY5BbOt72.jpg",
+    "color": "#9393e4",
+    "link": "https://anilist.co/manga/194700"
+   },
+   "cover_checked": 1798820757,
+   "cover_rules": 2
+  },
   {
    "source": "Anime News Network",
    "title": "Disney+ 2027 Korean Slate Includes Live-Action Series of 3 Webtoons",
@@ -33,10 +54,10 @@
     "film"
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLB/youtube/oNHV0jcMLvI.jpg",
-   "image_checked": 1798817248,
    "cover": null,
    "cover_checked": 1798817248,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798817248
   },
   {
    "source": "Anime News Network",
@@ -611,7 +632,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH0/youtube/dgvKeSUqOSQ.jpg",
    "cover": null,
-   "cover_checked": 1798732340,
+   "cover_checked": 1798820757,
    "cover_rules": 2,
    "image_checked": 1798732338
   },
