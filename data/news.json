@@ -1,28 +1,43 @@
 {
- "updated": 1798829694,
+ "updated": 1798832853,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798829694
+   "last_ok": 1798832853
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798829694
+   "last_ok": 1798832853
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798829694
+   "last_ok": 1798832853
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798829694
+   "last_ok": 1798832853
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798829694
+   "last_ok": 1798832853
   }
  },
  "stories": [
+  {
+   "source": "MyAnimeList",
+   "title": "North American Anime & Manga Releases for January",
+   "link": "https://myanimelist.net/news/75122095?_location=rss",
+   "published": 1798830188,
+   "excerpt": "Here are the North American anime, manga, and light novel releases for January. Week 1: January 5 - 11 Anime Releases Mato Seihei no Slave 2 (Chained Soldier…",
+   "topics": [
+    "manga",
+    "anime"
+   ],
+   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798823696-1340c4a5b6bac5868ec89afafe397fa9.jpeg",
+   "cover": null,
+   "cover_checked": 1798832859,
+   "cover_rules": 2
+  },
   {
    "source": "Anime Corner",
    "title": "Voice Actress Maki Kawase Announces Marriage",
@@ -245,7 +260,7 @@
    },
    "cover_checked": 1798810684,
    "cover_rules": 2,
-   "image_checked": 1798810677
+   "image_checked": 1798832855
   },
   {
    "source": "Anime News Network",
@@ -973,7 +988,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gC7/cms/news.10/245199/aowamegutte.jpg",
    "cover": null,
-   "cover_checked": 1798746449,
+   "cover_checked": 1798832859,
    "cover_rules": 2,
    "image_checked": 1798656838
   },
@@ -3181,7 +3196,7 @@
    "cover": null,
    "cover_checked": 1798799253,
    "cover_rules": 2,
-   "image_checked": 1798810677
+   "image_checked": 1798832855
   },
   {
    "source": "Crunchyroll News",
@@ -3416,7 +3431,7 @@
    "cover": null,
    "cover_checked": 1798799253,
    "cover_rules": 2,
-   "image_checked": 1798810677
+   "image_checked": 1798832855
   },
   {
    "source": "Crunchyroll News",
