@@ -1,28 +1,53 @@
 {
- "updated": 1798775828,
+ "updated": 1798779705,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798775828
+   "last_ok": 1798779705
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798775828
+   "last_ok": 1798779705
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798775828
+   "last_ok": 1798779705
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798775828
+   "last_ok": 1798779705
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798775828
+   "last_ok": 1798779705
   }
  },
  "stories": [
+  {
+   "source": "Anime News Network",
+   "title": "In Memoriam",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-31/in-memoriam/.245151",
+   "published": 1798779000,
+   "excerpt": "",
+   "topics": [],
+   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHE/cms/news.10/245151/depositphotos-644419636-l.jpg",
+   "image_checked": 1798779714,
+   "cover": null,
+   "cover_checked": 1798779716,
+   "cover_rules": 2
+  },
+  {
+   "source": "MyAnimeList",
+   "title": "Voice Actress Maki Kawase Announces Marriage",
+   "link": "https://myanimelist.net/news/75119938?_location=rss",
+   "published": 1798778825,
+   "excerpt": "Voice actress Maki Kawase announced her marriage on her social media account on Friday. In her announcement, Kawase shared the news through a written message…",
+   "topics": [],
+   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798778789-7d6ba54994d0f99b4b2731ce7b782901.jpeg",
+   "cover": null,
+   "cover_checked": 1798779716,
+   "cover_rules": 2
+  },
   {
    "source": "Anime Corner",
    "title": "Voice Actress Lynn Announces Marriage",
@@ -33,10 +58,10 @@
     "anime"
    ],
    "image": "https://static.animecorner.me/2027/01/1798774762-aedf4eebc8253100f23a838d7d5637b5.jpg",
-   "image_checked": 1798775830,
    "cover": null,
    "cover_checked": 1798775832,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798775830
   },
   {
    "source": "MyAnimeList",
@@ -60,7 +85,6 @@
     "anime"
    ],
    "image": "https://static.animecorner.me/2027/01/1798773661-a7469526edd04a9c78ad54e1fdb19692.png",
-   "image_checked": 1798775830,
    "cover": {
     "title": "BanG Dream! MyGO!!!!! // Ave Mujica",
     "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189121-crIK004K2ZA0.png",
@@ -69,6 +93,22 @@
     "link": "https://anilist.co/anime/189121"
    },
    "cover_checked": 1798775832,
+   "cover_rules": 2,
+   "image_checked": 1798775830
+  },
+  {
+   "source": "Anime News Network",
+   "title": "LONA Original Anime's 1st 4 Minutes Streamed",
+   "link": "https://www.animenewsnetwork.com/news/2026-12-31/lona-original-anime-1st-4-minutes-streamed/.245366",
+   "published": 1798772500,
+   "excerpt": "",
+   "topics": [
+    "anime"
+   ],
+   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLH/youtube/Ne7K61aXGmU.jpg",
+   "image_checked": 1798779714,
+   "cover": null,
+   "cover_checked": 1798779716,
    "cover_rules": 2
   },
   {
