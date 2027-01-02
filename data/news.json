@@ -1,28 +1,43 @@
 {
- "updated": 1798882935,
+ "updated": 1798886374,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798882935
+   "last_ok": 1798886374
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798882935
+   "last_ok": 1798886374
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798882935
+   "last_ok": 1798886374
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798882935
+   "last_ok": 1798886374
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798882935
+   "last_ok": 1798886374
   }
  },
  "stories": [
+  {
+   "source": "Anime News Network",
+   "title": "Finnish Creator Enewald's The White Witch Runs Beneath a Starless Sky Manga Launches in Comic Zenon",
+   "link": "https://www.animenewsnetwork.com/news/2027-01-02/finnish-creator-enewald-the-white-witch-runs-beneath-a-starless-sky-manga-launches-in-comic-zenon/.245353",
+   "published": 1798884900,
+   "excerpt": "",
+   "topics": [
+    "manga"
+   ],
+   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gP7/cms/news.10/245353/banner-the-white-witch-runs-beneath.png.jpg",
+   "image_checked": 1798886376,
+   "cover": null,
+   "cover_checked": 1798886377,
+   "cover_rules": 2
+  },
   {
    "source": "Anime Corner",
    "title": "Shangri-La Frontier Game Reveals New Key Visual Featuring Wethermon, New Info Coming January 7",
@@ -33,7 +48,6 @@
     "games"
    ],
    "image": "https://static.animecorner.me/2027/01/1798877119-480eea22f4256c4b89dd2b61c73e88ec-1024x576.png",
-   "image_checked": 1798882937,
    "cover": {
     "title": "Shangri-La Frontier",
     "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx151970-xtIx3VqEk02X.jpg",
@@ -42,7 +56,8 @@
     "link": "https://anilist.co/anime/151970"
    },
    "cover_checked": 1798882938,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798882937
   },
   {
    "source": "Anime News Network",
@@ -481,7 +496,7 @@
    ],
    "image": "https://static.animecorner.me/2027/01/1798797675-79685c06b749720aa19d5945009c857d.png",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798799252
   },
@@ -1319,7 +1334,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA5/cms/news.10/245232/9781647296582.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -1334,7 +1349,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF4/cms/news.7/207477/322307001167.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -1370,7 +1385,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKK/cms/news.10/245234/ghdn2cdagaaatxl.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -1406,7 +1421,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI3/cms/news.10/245270/81v9ejr-lnl.sl1500.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -1463,7 +1478,7 @@
    ],
    "image": "https://static.animecorner.me/2026/12/1798588479-ec4c3b9f13e459c5755c389b8ead1763-1024x576.png",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -1478,7 +1493,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK5/cms/news.10/245274/fall-in-love-like-a-comic.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -1493,7 +1508,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gE5/cms/news.10/245283/preventer-7.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -1548,7 +1563,7 @@
    "topics": [],
    "image": "https://a.storyblok.com/f/178900/960x540/f11a4c07bd/battle-operation-2.png",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2
   },
   {
@@ -1562,7 +1577,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA8/cms/news.10/245294/yuasan.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -1577,7 +1592,7 @@
    ],
    "image": "https://static.animecorner.me/2026/12/1798564723-d40a6c9bf82ab5812a557bc91cf32a88-1024x576.png",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -1592,7 +1607,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/news.10/245313/hahntfbbuaaucs7.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -1628,7 +1643,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gED/cms/news.10/245314/hamswlibmaa7tof.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -1663,7 +1678,7 @@
    ],
    "image": "https://a.storyblok.com/f/178900/960x540/64a79572d2/witch-hat-atelier-episode-8.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2
   },
   {
@@ -1677,7 +1692,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gT3/cms/news.10/245320/gintamagame.png.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -1692,7 +1707,7 @@
    ],
    "image": "https://static.animecorner.me/2026/12/1798563284-beb53704d2b893ae930c47ef92fbf1b7-1024x536.png",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -1730,7 +1745,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gNM/youtube/gJJAgj2K2r8.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -1743,7 +1758,7 @@
    "topics": [],
    "image": "https://static.animecorner.me/2026/12/1798557943-d17fa7fe873af649b4aab50662bdb9b2-1024x576.png",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -1759,7 +1774,7 @@
    ],
    "image": "https://static.animecorner.me/2026/12/1798556860-e428f57d6de4df17c9a40e86c16e407d-1024x576.png",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -1774,7 +1789,7 @@
    ],
    "image": "https://static.animecorner.me/2026/12/1798553175-f68a2dc3765831dd4b3e61d1861c6762.png",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -1896,7 +1911,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gNP/cms/news.10/245327/topman02.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -1976,7 +1991,7 @@
    ],
    "image": "https://static.animecorner.me/2026/12/1798522971-d0a10d92a45e1b2b0648996dc4f71074-1024x576.png",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -2034,7 +2049,7 @@
    ],
    "image": "https://static.animecorner.me/2026/12/1798520192-cc28edc18f61e3a3323e59928bbb34b4-1024x576.png",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -2134,7 +2149,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIH/cms/news.8/227747/kimetsu.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -2149,7 +2164,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHI/cms/news.10/245316/977a869dc452b28944480c39dd1ed380.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -2164,7 +2179,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gUC/cms/news.10/245184/71yu5yr003l.sl1000.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -2179,7 +2194,7 @@
    ],
    "image": "https://a.storyblok.com/f/178900/960x540/ed788400f9/fhana-header.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2
   },
   {
@@ -2214,7 +2229,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/news.10/245261/mecha1lq.webp",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -2229,7 +2244,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gMQ/cms/news.10/245290/lance.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -2244,7 +2259,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gII/herald/204280/nintendo.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -2259,7 +2274,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLD/cms/news.10/245223/set-my-heart-on-fire.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -2317,7 +2332,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHD/cms/news.9/242234/mera-death.png.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -2333,7 +2348,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/news.10/243996/this-world-is-worth-fighting-for.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -2368,7 +2383,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gED/cms/news.10/243744/tsugumiproject-kv2.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -2383,7 +2398,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g74/cms/news.10/245295/flip.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -2420,7 +2435,7 @@
    ],
    "image": "https://static.animecorner.me/2026/12/1798481383-432958fee079d73fa64a72d671d19d5d-1024x576.png",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -2436,7 +2451,7 @@
    ],
    "image": "https://static.animecorner.me/2026/12/1798477946-9e2415be1b54e9303ffda450793656bc.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -2450,8 +2465,14 @@
     "anime"
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHH/cms/news.10/242682/zombie-kv.jpg",
-   "cover": null,
-   "cover_checked": 1798799253,
+   "cover": {
+    "title": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx174427-ozv3bFtwB08m.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174427-ozv3bFtwB08m.jpg",
+    "color": "#e41a43",
+    "link": "https://anilist.co/anime/174427"
+   },
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -2530,7 +2551,7 @@
    ],
    "image": "https://static.animecorner.me/2026/12/1798475268-49107c3f382a3fbb4f8c5db3c579ab65-1024x576.png",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798620256
   },
@@ -2609,7 +2630,7 @@
    ],
    "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798472640-4c61abdcf0c7487a7e3bc2a606be3a79.jpeg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2
   },
   {
@@ -2623,7 +2644,7 @@
    ],
    "image": "https://static.animecorner.me/2026/12/1798470680-e132e745659a25bd6e39ec54d5789d0b.png",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798621166
   },
@@ -2659,7 +2680,7 @@
    ],
    "image": "https://static.animecorner.me/2026/12/1797094860-8123bb4f9e25a99a75dd03bbc7e6aab9.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798621166
   },
@@ -2674,7 +2695,7 @@
    ],
    "image": "https://a.storyblok.com/f/178900/1460x821/623cdec284/next_gridman_project_anime_concept_art.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2
   },
   {
@@ -2729,7 +2750,7 @@
    ],
    "image": "https://static.animecorner.me/2026/12/1798452139-4b3ac62e168444c007d34af131aa68d5.png",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798621166
   },
@@ -2824,7 +2845,7 @@
    ],
    "image": "https://a.storyblok.com/f/178900/960x540/9550d8bfef/hideshi-hino.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2
   },
   {
@@ -3021,7 +3042,7 @@
    ],
    "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798304562-9475ae29e763695c8e43f84fb3862267.jpeg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2
   },
   {
@@ -3118,7 +3139,7 @@
    ],
    "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798293665-10a0fd1ea1f92a9b596cd88a1edf0b68.jpeg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2
   },
   {
@@ -3153,7 +3174,7 @@
    ],
    "image": "https://a.storyblok.com/f/178900/1920x1080/1415f14e63/from-far-away-ending-hero.png",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2
   },
   {
@@ -3272,7 +3293,7 @@
    ],
    "image": "https://a.storyblok.com/f/178900/960x540/0fb7756df1/spira-spica-my-dress-up-darling-collab-mv.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2
   },
   {
@@ -3286,7 +3307,7 @@
    ],
    "image": "https://a.storyblok.com/f/178900/960x540/1e9824f1a4/hina-aoki-arena-a5-mv.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2
   },
   {
@@ -3301,7 +3322,7 @@
    ],
    "image": "https://a.storyblok.com/f/178900/960x540/822d83cbd8/mai-chihara-sayonara-princess-mv.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2
   },
   {
@@ -3337,7 +3358,7 @@
    ],
    "image": "",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798879636
   },
@@ -3436,7 +3457,7 @@
    ],
    "image": "https://a.storyblok.com/f/178900/1064x599/dddad9ceba/even-the-student-council-has-its-holes-holiday-art-2026.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2
   },
   {
@@ -3572,7 +3593,7 @@
    ],
    "image": "",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2,
    "image_checked": 1798879636
   },
@@ -3670,7 +3691,7 @@
    ],
    "image": "https://a.storyblok.com/f/178900/1460x821/9366acc1f3/the-demons-are-planning-something-good.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2
   },
   {
@@ -3704,7 +3725,7 @@
    ],
    "image": "https://a.storyblok.com/f/178900/960x540/d8a355ea0d/nobuhiko-okamoto-akakute-aoi-mv.jpg",
    "cover": null,
-   "cover_checked": 1798799253,
+   "cover_checked": 1798886377,
    "cover_rules": 2
   },
   {
