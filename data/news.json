@@ -1,28 +1,49 @@
 {
- "updated": 1798894308,
+ "updated": 1798897720,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798894308
+   "last_ok": 1798897720
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798894308
+   "last_ok": 1798897720
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798894308
+   "last_ok": 1798897720
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798894308
+   "last_ok": 1798897720
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798894308
+   "last_ok": 1798897720
   }
  },
  "stories": [
+  {
+   "source": "Crunchyroll News",
+   "title": "The Cat and the Dragon Season 2 Anime Shares Creditless Opening and Ending Videos",
+   "link": "https://crunchyroll.com/news/latest/2027/1/2/the-cat-and-the-dragon-season-2-anime-creditless-opening-ending",
+   "published": 1798896360,
+   "excerpt": "Crunchyroll streams adaptation based on fantasy light novel series",
+   "topics": [
+    "manga",
+    "anime"
+   ],
+   "image": "https://a.storyblok.com/f/178900/1560x878/b4d0886244/the_cat_and_the_dragon_season2_ed_header.jpg",
+   "cover": {
+    "title": "The Cat and the Dragon",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186863-AO4efoB8HuzA.png",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186863-AO4efoB8HuzA.png",
+    "color": "#e4e45d",
+    "link": "https://anilist.co/anime/186863"
+   },
+   "cover_checked": 1798897723,
+   "cover_rules": 2
+  },
   {
    "source": "Anime News Network",
    "title": "MangaGamer Launches Rose Guns Days Visual Novel's Season 3",
@@ -37,6 +58,22 @@
    "image_checked": 1798894310,
    "cover": null,
    "cover_checked": 1798894311,
+   "cover_rules": 2
+  },
+  {
+   "source": "Anime News Network",
+   "title": "MangaGamer Launches Rose Guns Days Visual Novel's Season 3",
+   "link": "https://www.animenewsnetwork.com/news/2027-01-02/mangagamer-launches-rose-guns-days-visual-novel-season-3/.245376",
+   "published": 1798892100,
+   "excerpt": "",
+   "topics": [
+    "anime",
+    "games"
+   ],
+   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFD/cms/news.10/245376/unnamed-4.png.jpg",
+   "image_checked": 1798897722,
+   "cover": null,
+   "cover_checked": 1798897723,
    "cover_rules": 2
   },
   {
