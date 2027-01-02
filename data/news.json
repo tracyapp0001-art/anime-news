@@ -1,28 +1,51 @@
 {
- "updated": 1798906237,
+ "updated": 1798908292,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798906237
+   "last_ok": 1798908292
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798906237
+   "last_ok": 1798908292
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798906237
+   "last_ok": 1798908292
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798906237
+   "last_ok": 1798908292
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798906237
+   "last_ok": 1798908292
   }
  },
  "stories": [
+  {
+   "source": "Anime News Network",
+   "title": "Killer Peter Webtoon Gets Live-Action Series",
+   "link": "https://www.animenewsnetwork.com/news/2027-01-02/killer-peter-webtoon-gets-live-action-series/.245222",
+   "published": 1798906500,
+   "excerpt": "",
+   "topics": [
+    "manga",
+    "film",
+    "music"
+   ],
+   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gB8/cms/news.10/245222/5roa7hphfppke31mfzdpjqqj76ybxzm4wqbdq1zui7rosg1b9lmhqafmvd2nhpbvjugjdawz0zm6lsgskerxxa.webp",
+   "image_checked": 1798908294,
+   "cover": {
+    "title": "Killer Peter",
+    "small": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx170688-tie6n1X1sZ4h.jpg",
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx170688-tie6n1X1sZ4h.jpg",
+    "color": "#e4bb35",
+    "link": "https://anilist.co/manga/170688"
+   },
+   "cover_checked": 1798908294,
+   "cover_rules": 2
+  },
   {
    "source": "Anime Corner",
    "title": "Interview: Lotus Juice on Persona 3 Reload - \"I Don't Like to Slack Off When It Comes to Music\"",
@@ -960,7 +983,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH0/youtube/dgvKeSUqOSQ.jpg",
    "cover": null,
-   "cover_checked": 1798820757,
+   "cover_checked": 1798908294,
    "cover_rules": 2,
    "image_checked": 1798732338
   },
