@@ -1,28 +1,57 @@
 {
- "updated": 1798846940,
+ "updated": 1798851546,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798846940
+   "last_ok": 1798851546
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798846940
+   "last_ok": 1798851546
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798846940
+   "last_ok": 1798851546
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798846940
+   "last_ok": 1798851546
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798846940
+   "last_ok": 1798851546
   }
  },
  "stories": [
+  {
+   "source": "MyAnimeList",
+   "title": "Winter 2027 Simulcast List",
+   "link": "https://myanimelist.net/news/75123022?_location=rss",
+   "published": 1798848665,
+   "excerpt": "In this thread, you'll find a comprehensive list of television anime acquired for simulcast release during the Winter 2027 season. Anime series licensed for…",
+   "topics": [
+    "anime"
+   ],
+   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798848616-eb673d8f6022190b4a46c5a1175b448f.jpeg",
+   "cover": null,
+   "cover_checked": 1798851548,
+   "cover_rules": 2
+  },
+  {
+   "source": "MyAnimeList",
+   "title": "Q1 2027 Anime & Manga Licenses",
+   "link": "https://myanimelist.net/news/75123018?_location=rss",
+   "published": 1798848559,
+   "excerpt": "In this thread, you'll find a comprehensive list of anime and manga licensed in the fourth quarter (Jan-Mar) of 2027. Winter 2027 anime which were licensed…",
+   "topics": [
+    "manga",
+    "anime"
+   ],
+   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798848510-9a32b78a44f43ed34e94974b1e0aab45.jpeg",
+   "cover": null,
+   "cover_checked": 1798851548,
+   "cover_rules": 2
+  },
   {
    "source": "MyAnimeList",
    "title": "North American Anime & Manga Releases for January",
@@ -539,7 +568,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI8/cms/news.10/245365/20270101-img01-819x1024.jpg",
    "cover": null,
-   "cover_checked": 1798762354,
+   "cover_checked": 1798851548,
    "cover_rules": 2,
    "image_checked": 1798762351
   },
