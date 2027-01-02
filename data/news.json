@@ -1,25 +1,25 @@
 {
- "updated": 1798888369,
+ "updated": 1798891679,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798888369
+   "last_ok": 1798891679
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798888369
+   "last_ok": 1798891679
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798888369
+   "last_ok": 1798891679
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798888369
+   "last_ok": 1798891679
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798888369
+   "last_ok": 1798891679
   }
  },
  "stories": [
@@ -1268,7 +1268,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIG/cms/news.10/245280/ansatsuyuusha.jpg",
    "cover": null,
-   "cover_checked": 1798802606,
+   "cover_checked": 1798891682,
    "cover_rules": 2,
    "image_checked": 1798626478
   },
@@ -1283,7 +1283,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD9/cms/news.10/245292/jiraiglico-mangavol01.jpg",
    "cover": null,
-   "cover_checked": 1798802606,
+   "cover_checked": 1798891682,
    "cover_rules": 2,
    "image_checked": 1798626478
   },
@@ -1298,7 +1298,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFF/cms/news.10/245341/doushishoujoyo.jpg",
    "cover": null,
-   "cover_checked": 1798802606,
+   "cover_checked": 1798891682,
    "cover_rules": 2,
    "image_checked": 1798626478
   },
