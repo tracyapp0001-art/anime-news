@@ -1,28 +1,43 @@
 {
- "updated": 1798876566,
+ "updated": 1798879634,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798876566
+   "last_ok": 1798879634
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798876566
+   "last_ok": 1798879634
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798876566
+   "last_ok": 1798879634
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798876566
+   "last_ok": 1798879634
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798876566
+   "last_ok": 1798879634
   }
  },
  "stories": [
+  {
+   "source": "Anime News Network",
+   "title": "Crunchyroll Reveals English Dub Cast, Staff for The Fledgling Demon Lord's Starter Shop Anime",
+   "link": "https://www.animenewsnetwork.com/news/2027-01-02/crunchyroll-reveals-english-dub-cast-staff-for-the-fledgling-demon-lord-starter-shop-anime/.245389",
+   "published": 1798877137,
+   "excerpt": "",
+   "topics": [
+    "anime"
+   ],
+   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG9/cms/news.10/242541/sudachi.jpg",
+   "image_checked": 1798879636,
+   "cover": null,
+   "cover_checked": 1798879643,
+   "cover_rules": 2
+  },
   {
    "source": "MyAnimeList",
    "title": "Voice Actress Aimi Tanaka Announces Marriage",
@@ -36,6 +51,22 @@
    "cover_rules": 2
   },
   {
+   "source": "Anime News Network",
+   "title": "Walking in Your Tracks Boys-Love Manga Gets Live-Action Series",
+   "link": "https://www.animenewsnetwork.com/news/2027-01-02/walking-in-your-tracks-boys-love-manga-gets-live-action-series/.245388",
+   "published": 1798875263,
+   "excerpt": "",
+   "topics": [
+    "manga",
+    "film"
+   ],
+   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFH/cms/news.10/245388/walking-01.webp",
+   "image_checked": 1798879636,
+   "cover": null,
+   "cover_checked": 1798879643,
+   "cover_rules": 2
+  },
+  {
    "source": "Anime Corner",
    "title": "Press Conference: The Ancient Magus' Bride Author Kore Yamazaki on Making Manga - \"It's About Creating a Connection\"",
    "link": "https://animecorner.me/press-conference-kore-yamazaki-ancient-magus-bride-manga-barcelona-2026/",
@@ -45,10 +76,10 @@
     "manga"
    ],
    "image": "https://static.animecorner.me/2026/12/1798683626-e146627b89d418c61fffe8cde2249198.png",
-   "image_checked": 1798876568,
    "cover": null,
    "cover_checked": 1798876569,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798876568
   },
   {
    "source": "Crunchyroll News",
@@ -351,7 +382,7 @@
    },
    "cover_checked": 1798810684,
    "cover_rules": 2,
-   "image_checked": 1798855068
+   "image_checked": 1798879636
   },
   {
    "source": "Anime News Network",
@@ -444,7 +475,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ4/cms/news.10/245343/rhythmheavengroove.jpg",
    "cover": null,
-   "cover_checked": 1798792277,
+   "cover_checked": 1798879643,
    "cover_rules": 2,
    "image_checked": 1798792275
   },
@@ -3287,7 +3318,7 @@
    "cover": null,
    "cover_checked": 1798799253,
    "cover_rules": 2,
-   "image_checked": 1798855068
+   "image_checked": 1798879636
   },
   {
    "source": "Crunchyroll News",
@@ -3522,7 +3553,7 @@
    "cover": null,
    "cover_checked": 1798799253,
    "cover_rules": 2,
-   "image_checked": 1798855068
+   "image_checked": 1798879636
   },
   {
    "source": "Crunchyroll News",
