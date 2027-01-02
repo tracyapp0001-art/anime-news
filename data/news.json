@@ -1,28 +1,44 @@
 {
- "updated": 1798891679,
+ "updated": 1798894308,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798891679
+   "last_ok": 1798894308
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798891679
+   "last_ok": 1798894308
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798891679
+   "last_ok": 1798894308
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798891679
+   "last_ok": 1798894308
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798891679
+   "last_ok": 1798894308
   }
  },
  "stories": [
+  {
+   "source": "Anime News Network",
+   "title": "MangaGamer Launches Rose Guns Days Visual Novel's Season 3",
+   "link": "https://www.animenewsnetwork.com/news/2027-01-01/mangagamer-launches-rose-guns-days-visual-novel-season-3/.245376",
+   "published": 1798892100,
+   "excerpt": "",
+   "topics": [
+    "anime",
+    "games"
+   ],
+   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFD/cms/news.10/245376/unnamed-4.png.jpg",
+   "image_checked": 1798894310,
+   "cover": null,
+   "cover_checked": 1798894311,
+   "cover_rules": 2
+  },
   {
    "source": "Anime News Network",
    "title": "Finnish Creator Enewald's The White Witch Runs Beneath a Starless Sky Manga Launches in Comic Zenon",
