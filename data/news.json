@@ -1,25 +1,25 @@
 {
- "updated": 1798886374,
+ "updated": 1798888369,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798886374
+   "last_ok": 1798888369
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798886374
+   "last_ok": 1798888369
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798886374
+   "last_ok": 1798888369
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798886374
+   "last_ok": 1798888369
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798886374
+   "last_ok": 1798888369
   }
  },
  "stories": [
@@ -33,10 +33,10 @@
     "manga"
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gP7/cms/news.10/245353/banner-the-white-witch-runs-beneath.png.jpg",
-   "image_checked": 1798886376,
    "cover": null,
    "cover_checked": 1798886377,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798886376
   },
   {
    "source": "Anime Corner",
