@@ -1,28 +1,55 @@
 {
- "updated": 1798873012,
+ "updated": 1798876566,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798873012
+   "last_ok": 1798876566
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798873012
+   "last_ok": 1798876566
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798873012
+   "last_ok": 1798876566
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798873012
+   "last_ok": 1798876566
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798873012
+   "last_ok": 1798876566
   }
  },
  "stories": [
+  {
+   "source": "MyAnimeList",
+   "title": "Voice Actress Aimi Tanaka Announces Marriage",
+   "link": "https://myanimelist.net/news/75124416?_location=rss",
+   "published": 1798876157,
+   "excerpt": "Voice actress Aimi Tanaka announced her marriage on her official X account on Saturday. Tanaka shared the news through a written message, stating, \"To everyone…",
+   "topics": [],
+   "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798876120-861dd1c0aae9bf3f87bc0d6f7e8977c4.jpeg",
+   "cover": null,
+   "cover_checked": 1798876569,
+   "cover_rules": 2
+  },
+  {
+   "source": "Anime Corner",
+   "title": "Press Conference: The Ancient Magus' Bride Author Kore Yamazaki on Making Manga - \"It's About Creating a Connection\"",
+   "link": "https://animecorner.me/press-conference-kore-yamazaki-ancient-magus-bride-manga-barcelona-2026/",
+   "published": 1798875108,
+   "excerpt": "The Ancient Magus’ Bride author Kore Yamazaki talks about how Chise and Elias were created, her love of folklore, and her advice for new manga artists.",
+   "topics": [
+    "manga"
+   ],
+   "image": "https://static.animecorner.me/2026/12/1798683626-e146627b89d418c61fffe8cde2249198.png",
+   "image_checked": 1798876568,
+   "cover": null,
+   "cover_checked": 1798876569,
+   "cover_rules": 2
+  },
   {
    "source": "Crunchyroll News",
    "title": "The Fledgling Demon Lord's Starter Shop English Dub Now Streaming on Crunchyroll",
@@ -452,7 +479,7 @@
    "topics": [],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLP/cms/news.6/198677/comiket.jpg",
    "cover": null,
-   "cover_checked": 1798787661,
+   "cover_checked": 1798876569,
    "cover_rules": 2,
    "image_checked": 1798787656
   },
