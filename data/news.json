@@ -1,28 +1,43 @@
 {
- "updated": 1798900759,
+ "updated": 1798902851,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798900759
+   "last_ok": 1798902851
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798900759
+   "last_ok": 1798902851
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798900759
+   "last_ok": 1798902851
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798900759
+   "last_ok": 1798902851
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798900759
+   "last_ok": 1798902851
   }
  },
  "stories": [
+  {
+   "source": "Anime Corner",
+   "title": "Interview: Lotus Juice on Persona 3 Reload - \"I Don't Like to Slack Off When It Comes to Music\"",
+   "link": "https://animecorner.me/interview-lotus-juice-persona-3-reload-manga-barcelona-2026/",
+   "published": 1798901732,
+   "excerpt": "Lotus Juice talks about returning for Persona 3 Reload, working with Shoji Meguro and Taku Iwasaki, and what fans tell him after his shows.",
+   "topics": [
+    "music"
+   ],
+   "image": "https://static.animecorner.me/2026/12/1798670913-de5af57a46613245e17fa70a8c541e6b.png",
+   "image_checked": 1798902853,
+   "cover": null,
+   "cover_checked": 1798902860,
+   "cover_rules": 2
+  },
   {
    "source": "Anime News Network",
    "title": "Questry Acquires Anime Production Company Genco",
@@ -33,10 +48,10 @@
     "anime"
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gNJ/cms/news.10/245368/questry-genco.jpg.webp",
-   "image_checked": 1798900761,
    "cover": null,
    "cover_checked": 1798900762,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798900761
   },
   {
    "source": "Crunchyroll News",
@@ -486,7 +501,7 @@
    },
    "cover_checked": 1798810684,
    "cover_rules": 2,
-   "image_checked": 1798879636
+   "image_checked": 1798902853
   },
   {
    "source": "Anime News Network",
@@ -3428,7 +3443,7 @@
    "cover": null,
    "cover_checked": 1798886377,
    "cover_rules": 2,
-   "image_checked": 1798879636
+   "image_checked": 1798902853
   },
   {
    "source": "Crunchyroll News",
@@ -3663,7 +3678,7 @@
    "cover": null,
    "cover_checked": 1798886377,
    "cover_rules": 2,
-   "image_checked": 1798879636
+   "image_checked": 1798902853
   },
   {
    "source": "Crunchyroll News",
