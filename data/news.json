@@ -1,25 +1,25 @@
 {
- "updated": 1798868747,
+ "updated": 1798873012,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798868747
+   "last_ok": 1798873012
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798868747
+   "last_ok": 1798873012
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798868747
+   "last_ok": 1798873012
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798868747
+   "last_ok": 1798873012
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798868747
+   "last_ok": 1798873012
   }
  },
  "stories": [
@@ -465,7 +465,7 @@
    "topics": [],
    "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798780693-b01d358600414a0c1ddc31e0f7d1179b.jpeg",
    "cover": null,
-   "cover_checked": 1798783148,
+   "cover_checked": 1798873015,
    "cover_rules": 2
   },
   {
