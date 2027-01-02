@@ -1,28 +1,43 @@
 {
- "updated": 1798897720,
+ "updated": 1798900759,
  "status": {
   "Crunchyroll News": {
    "ok": true,
-   "last_ok": 1798897720
+   "last_ok": 1798900759
   },
   "MyAnimeList": {
    "ok": true,
-   "last_ok": 1798897720
+   "last_ok": 1798900759
   },
   "Anime Corner": {
    "ok": true,
-   "last_ok": 1798897720
+   "last_ok": 1798900759
   },
   "Anime Herald": {
    "ok": true,
-   "last_ok": 1798897720
+   "last_ok": 1798900759
   },
   "Anime News Network": {
    "ok": true,
-   "last_ok": 1798897720
+   "last_ok": 1798900759
   }
  },
  "stories": [
+  {
+   "source": "Anime News Network",
+   "title": "Questry Acquires Anime Production Company Genco",
+   "link": "https://www.animenewsnetwork.com/news/2027-01-02/questry-acquires-anime-production-company-genco/.245368",
+   "published": 1798899300,
+   "excerpt": "",
+   "topics": [
+    "anime"
+   ],
+   "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gNJ/cms/news.10/245368/questry-genco.jpg.webp",
+   "image_checked": 1798900761,
+   "cover": null,
+   "cover_checked": 1798900762,
+   "cover_rules": 2
+  },
   {
    "source": "Crunchyroll News",
    "title": "The Cat and the Dragon Season 2 Anime Shares Creditless Opening and Ending Videos",
@@ -71,10 +86,10 @@
     "games"
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFD/cms/news.10/245376/unnamed-4.png.jpg",
-   "image_checked": 1798897722,
    "cover": null,
    "cover_checked": 1798897723,
-   "cover_rules": 2
+   "cover_rules": 2,
+   "image_checked": 1798897722
   },
   {
    "source": "Anime News Network",
@@ -369,7 +384,7 @@
    ],
    "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gCG/cms/news.10/245355/instagram-12-30-2026-08-52-pm.png.jpg",
    "cover": null,
-   "cover_checked": 1798813738,
+   "cover_checked": 1798900762,
    "cover_rules": 2,
    "image_checked": 1798813734
   },
@@ -384,7 +399,7 @@
    ],
    "image": "https://a.storyblok.com/f/178900/1064x752/295bcd0ace/the-guy-she-was-interested-in-wasn-t-a-guy-at-all-new-years-artwork-2027.jpg",
    "cover": null,
-   "cover_checked": 1798813738,
+   "cover_checked": 1798900762,
    "cover_rules": 2
   },
   {
